@@ -1,0 +1,594 @@
+game_id,platform_name,price,min_ram,min_gpu,disk_space
+320,windows,0,,,
+320,mac,0,,,
+321,windows,0,,,
+321,mac,0,,,
+321,ios,0,,,
+321,android,0,,,
+322,windows,0,,,
+322,ios,0,,,
+322,android,0,,,
+323,windows,0,,,
+323,playstation,0,,,
+323,xbox,0,,,
+324,windows,0,,,
+324,playstation,0,,,
+324,xbox,0,,,
+1,windows,0.0,8.0,Video card must be 1 GB or more and should be a DirectX 11-compatible with support for Shader Model ,85.0
+1,linux,0.0,8.0,AMD GCN+ or NVIDIA Kepler+ with up-to-date Vulkan drivers.  Support for VK_EXT_graphics_pipeline_lib,85.0
+2,windows,0.0,4.0,"NVIDIA GeForce 8600/9600GT, ATI/AMD Radeon HD2600/3600",60.0
+2,mac,0.0,4.0,"Metal-capable GPU (AMD GCN-based GPU or newer, NVIDIA Kepler-based GPU or newer, Intel HD 4000 or ne",60.0
+2,linux,0.0,4.0,"AMD GCN+, NVIDIA Kepler+, or Intel HD 5000-series or newer",60.0
+3,windows,0.0,4.0,"NVIDIA 9800 GT 1GB / AMD HD 4870 1GB (DX 10, 10.1, 11)",125.0
+4,windows,0.0,8.0,NVIDIA GeForce GTX 960 2GB / AMD Radeon R7 370 2GB,40.0
+5,windows,4.99,2.5,"128mb Video Memory, capable of Shader Model 2.0+",0.2
+5,mac,4.99,2.5,"128mb Video Memory, capable of OpenGL 3.0+ support (2.1 with ARB extensions acceptable",0.2
+5,linux,4.99,2.5,"128mb Video Memory, capable of OpenGL 3.0+ support (2.1 with ARB extensions acceptable",0.2
+6,windows,0.0,8.0,Nvidia GTX 1650 4GB / AMD RX 5500XT 4GB / Intel ARC A380 6GB,65.0
+7,windows,4.99,4.0,1GB dedicated VRAM or better,10.0
+7,mac,4.99,4.0,1GB dedicated VRAM or better,10.0
+7,linux,4.99,4.0,1GB dedicated VRAM or better,10.0
+8,windows,59.99,16.0,NVIDIA GeForce GTX 1060 6GB / AMD Radeon RX 580 8GB,130.0
+9,windows,19.99,12.0,"AMD Radeon RX 470, NVIDIA GeForce GTX 1060, Intel® Arc™ A580",45.0
+9,mac,19.99,12.0,Apple M1,45.0
+10,windows,0.0,0.5,,15.0
+10,linux,0.0,1.0,"nVidia GeForce 8600/9600GT, ATI/AMD Radeon HD2600/3600 (Graphic Drivers: nVidia 310, AMD 12.11), Ope",15.0
+11,windows,38.99,12.0,NVIDIA GEFORCE GTX 1060 3 GB or AMD RADEON RX 580 4 GB,60.0
+12,windows,1.99,2.0,"Video card with 128 MB, Shader model 2.0. ATI X800, NVidia 6600 or better",13.0
+12,linux,1.99,2.0,"nVidia GeForce 8600/9600GT, ATI/AMD Radeon HD2600/3600 (Graphic Drivers: nVidia 310, AMD 12.11), Ope",13.0
+13,windows,3.99,1.0,HD Graphics 4000 or above,0.5
+14,windows,8.99,2.0,"256 mb video memory, shader model 3.0+",0.49
+14,mac,8.99,2.0,"256 mb video memory, OpenGL 2",0.49
+14,linux,8.99,2.0,"256 mb video memory, OpenGL 2",0.49
+15,windows,4.99,8.0,NVIDIA GeForce GTX 660 or AMD Radeon RX 460 or Intel HD 630 (2GB VRAM),25.0
+15,mac,4.99,8.0,Intel HD 630 or similar (2GB VRAM),25.0
+15,linux,4.99,8.0,Intel HD 630 or similar (2GB VRAM),25.0
+16,windows,3.99,12.0,GeForce GTX 1660 / Radeon RX 5500 XT 8GB / Arc A580,
+17,windows,31.99,8.0,NVIDIA GeForce GTX 1050 Ti or AMD Radeon RX 470,135.0
+18,windows,44.99,8.0,Nvidia GTX 970 / RX 480 / Intel Arc A380 / Qualcomm Adreno X1 (4GB+ of VRAM),150.0
+18,mac,44.99,8.0,Apple M1,150.0
+19,windows,13.99,8.0,NVIDIA GTX 970 / AMD Radeon R9 390,21.0
+20,windows,20.99,12.0,GeForce GTX 1060 6GB or Radeon RX 580 8GB or Arc A380,70.0
+20,mac,20.99,16.0,,80.0
+21,windows,14.99,8.0,Nvidia GeForce GTX 770 2GB / AMD Radeon R9 280 3GB,150.0
+22,windows,0.0,6.0,"AMD Radeon™ HD 7790 (2 GB), NVIDIA GeForce® GTX 950",75.0
+23,windows,2.99,1.0,INTEL HD Graphics 4600,
+24,windows,7.99,8.0,DX11 Compatible GeForce GTX 460 1GB or AMD HD 6850 1GB,50.0
+25,windows,9.89,8.0,NVIDIA GTX 670 2GB/AMD Radeon HD 7870 2GB or better,60.0
+25,mac,9.89,3.91,OpenGL 3 Compatible GPU with 1GB Video RAM,19.53
+26,windows,4.59,4.0,NVIDIA GeForce 8800GT,5.0
+27,windows,0.99,4.0,NVIDIA &amp; AMD (1GB VRAM),32.0
+27,linux,0.99,,,
+28,windows,0.0,4.0,,75.0
+29,windows,0.0,4.0,"NVIDIA GeForce 760, AMD Radeon R7 270X, or better",20.0
+30,windows,0.0,8.0,,4.0
+30,mac,0.0,8.0,,4.0
+30,linux,0.0,8.0,,4.0
+31,windows,0.0,6.0,NVIDIA® GeForce® GTX 660 2GB or GTX 1050 2GB / AMD Radeon HD 7850 2GB,105.0
+32,windows,0.0,4.0,DirectX 11 level video card: AMD Radeon 77XX / NVIDIA GeForce GTX 660. The minimum supported resolut,70.0
+32,mac,0.0,6.0,"Intel Iris Pro 5200 (Mac), or analog from AMD/Nvidia for Mac. Minimum supported resolution for the g",70.0
+32,linux,0.0,4.0,NVIDIA 660 with latest proprietary drivers (not older than 6 months) / similar AMD with latest propr,70.0
+33,windows,5.09,1.0,Radeon HD5450 or better; 256 MB or higher,3.0
+33,mac,5.09,4.0,NVidia or ATI graphics card,3.0
+33,linux,5.09,1.0,Radeon HD5450 or better; 256 MB or higher,3.0
+34,windows,7.49,,NVIDIA GForce GTX 1050,4.0
+35,windows,9.99,8.0,GeForce GTX 950 or Radeon HD 7970,1.0
+35,mac,9.99,8.0,Radeon Pro 450 or R9 M290X,3.0
+35,linux,9.99,8.0,GeForce GTX 950 or Radeon HD 7970,2.0
+36,windows,3.74,4.0,NVIDIA® GeForce® GTX 560 / AMD Radeon™ HD 6870 (1GB VRAM),40.0
+36,mac,3.74,4.0,AMD Radeon™ R9 M370X (2GB VRAM),40.0
+36,linux,3.74,4.0,NVIDIA® GeForce® GTX 560 / AMD Radeon™ HD 6870 (1GB VRAM),40.0
+37,windows,9.89,8.0,NVIDIA GeForce GTX 760 / NVIDIA GeForce GTX 1050 / AMD Radeon R7 260x / AMD Radeon RX 560,52.0
+38,windows,1.99,2.0,Video card must be 128 MB or more and with support for Pixel Shader 2.0b (ATI Radeon X800 or higher ,8.0
+38,linux,1.99,2.0,"nVidia GeForce 8600/9600GT, ATI/AMD Radeon HD2600/3600 (Graphic Drivers: nVidia 310, AMD 12.11), Ope",8.0
+39,windows,0.0,8.0,"AMD Radeon™ RX 470, NVIDIA® GeForce® GTX 970 / 1060 or Intel® Arc™ A580",115.0
+40,windows,7.49,4.0,"GeForce GTX 560 Ti (1GB), Radeon HD 7750 (1GB)",9.0
+40,mac,7.49,4.0,Metal capable Intel and AMD GPUs,9.0
+40,linux,7.49,4.0,"GeForce GTX 560 Ti (1GB), Radeon HD 7750 (1GB)",9.0
+41,windows,2.49,0.5,OpenGL 2.0 support,0.1
+41,mac,2.49,0.5,OpenGL 2.0 support,0.1
+42,windows,59.99,4.0,NVIDIA® GeForce GTX 750 Ti / ATI Radeon HD 7950,25.0
+43,windows,22.49,16.0,GeForce GTX 1660,40.0
+44,windows,13.39,8.0,"Dedicated graphics card with 4 GB of VRAM minimum, OpenGL 2.1 and GLSL 1.2 support (generally 2012 o",10.0
+44,mac,13.39,8.0,AMD or Intel Integrated (nVidia on Mac not compatible),10.0
+44,linux,13.39,8.0,"Dedicated graphics card with 4 GB of VRAM minimum, OpenGL 2.1 and GLSL 1.2 support (generally 2012 o",10.0
+45,windows,4.19,4.0,"OpenGL 2.0 compatible, ATI, Nvidia or Intel HD",2.0
+45,mac,4.19,4.0,Metal,2.0
+46,windows,7.49,2.0,Discreet video card,0.44
+46,mac,7.49,2.0,Discreet video card,0.44
+46,linux,7.49,2.0,Discreet video card,0.44
+47,windows,8.99,6.0,NVIDIA GeForce GTX 660 or AMD Radeon HD 7870,3.0
+48,windows,22.49,8.0,NVIDIA GeForce GTX 760 or AMD R9 270X,25.0
+49,windows,24.74,8.0,2 GB Dedicated Memory,15.0
+49,mac,24.74,8.0,2 GB Dedicated Memory,15.0
+49,linux,24.74,8.0,2 GB Dedicated Memory,15.0
+50,windows,7.99,8.0,NVIDIA GTX 550 Ti 2GB/AMD Radeon HD 7870 2GB or equivalent,30.0
+51,windows,13.39,6.0,GeForce GTX 700 series or similar,10.0
+52,windows,13.99,8.0,Nvidia GeForce GTX 660 or AMD Radeon R9 270,100.0
+53,windows,0.0,2.0,,0.78
+53,mac,0.0,2.0,,0.78
+54,windows,19.99,16.0,Minimum 6GB VRAM (AMD Radeon RX 570 / Nvidia GeForce GTX 1060),60.0
+55,windows,0.0,8.0,Nvidia GTX 1650 4GB / AMD RX 5500XT 4GB / Intel ARC A380 6GB,65.0
+56,windows,0.0,8.0,Nvidia GTX 1650 4GB / AMD RX 5500XT 4GB / Intel ARC A380 6GB,65.0
+57,windows,0.0,8.0,Nvidia GTX 1650 4GB / AMD RX 5500XT 4GB / Intel ARC A380 6GB,65.0
+58,windows,0.0,8.0,Nvidia GTX 1650 4GB / AMD RX 5500XT 4GB / Intel ARC A380 6GB,65.0
+59,windows,9.99,8.0,NVIDIA GTX 470 1GB /AMD HD 7870 2GB,12.0
+60,windows,29.99,4.0,NVIDIA GeForce GTX 760 | AMD Radeon HD 7950,25.0
+61,windows,14.99,4.0,Nvidia® GeForce™ GTX 470 (1.28GB) | AMD® HD 5850 (1GB) | Intel Iris Xe G7 (Tiger Lake) | AMD® Radeon,2.0
+61,mac,14.99,4.0,ATI Radeon HD 6970M,2.0
+61,linux,14.99,4.0,ATI Radeon HD 5850 or NVIDIA GeForce GTX470 with 1GB VRAM / Latest available proprietary drivers fro,2.0
+62,windows,7.49,4.0,Intel HD 4600 or equivalent - This includes most GPUs scoring greater than 950 points in the 3DMark ,20.0
+62,mac,7.49,4.0,Intel HD 4600 or equivalent,20.0
+63,windows,5.99,4.0,1 GB &amp; AMD 5570 or nVidia 450 or Intel Integrated Graphics 530,17.0
+63,mac,5.99,6.0,1 GB GPU Minimum - GeForce 775M | Radeon HD 6970 | Intel Iris Pro,17.0
+63,linux,5.99,6.0,1 GB VRAM Minimum - NVIDIA GeForce 650,17.0
+64,windows,19.99,2.0,Direct X 9.0c compliant video card with 512 MB of RAM,6.0
+65,windows,0.0,4.0,Nvidia GeForce 8800 GT,30.0
+66,windows,23.99,8.0,"Nvidia GTX 1060 3GB, AMD RX 470 4GB, Intel UHD graphics 630",15.0
+66,mac,23.99,8.0,Radeon Pro 570X 4GB,15.0
+67,windows,8.24,4.0,GTX 580 / AMD HD 7870,4.0
+68,windows,5.99,16.0,NVIDIA GeForce GTX 960 4GB or AMD Radeon RX 470 4GB,85.0
+69,windows,0.99,4.0,Graphics card with DX10 (shader model 4.0) capabilities,0.49
+70,windows,7.49,4.0,1GB VRAM / DirectX 10+ support,15.0
+70,mac,7.49,4.0,Intel HD 5000 (must support Metal API),15.0
+71,windows,4.99,2.0,NVIDIA GeForce 8500 /ATI Radeon HD 2600,13.0
+71,mac,4.99,4.0,ATI Radeon HD 2600 / NVidia Geforce 8800/ Intel HD 3000,13.0
+71,linux,4.99,4.0,Geforce 260,13.0
+72,windows,2.49,2.0,128MB,0.2
+72,mac,2.49,2.0,,0.2
+72,linux,2.49,2.0,,0.2
+73,windows,8.99,8.0,Nvidia® GeForce™ GTS 450 (1 GB) |  AMD® R7 250 (2 GB)  |  Intel Iris Xe G7 (Tiger Lake),4.0
+73,mac,8.99,6.0,"nVIDIA GeForce GTX 260, 512 MB or ATI Radeon HD 5670, 512 MB  (Does not support Intel Integrated Gra",4.0
+73,linux,8.99,6.0,"nVIDIA GeForce GTX 260, 512 MB or ATI Radeon HD 5670, 512 MB  (Does not support Intel Integrated Gra",4.0
+74,windows,7.49,8.0,"NVIDIA GeForce GTX 660 or AMD Radeon HD 7850 or Intel HD Graphics 4000, with 1 GB video memory",50.0
+74,mac,7.49,8.0,Intel HD Graphics 5000 or better,45.0
+75,windows,3.74,1.0,"DX11, DX12 capable",2.44
+75,mac,3.74,,Metal capable Intel and AMD GPUs,
+76,windows,4.49,8.0,NVIDIA Geforce GTX 660 2GB or AMD Radeon HD 7850 2GB,45.0
+77,windows,1.99,,,
+77,mac,1.99,,,
+77,linux,1.99,,,
+78,windows,1.99,0.5,DirectX 8.1 level Graphics Card (requires support for SSE),6.35
+78,linux,1.99,,,
+79,windows,2.0,1.0,"DirectX 9 graphics card with 512Mb Video RAM: AMD Radeon HD 2600 XT, nVidia 8600",12.0
+79,mac,2.0,4.0,"512Mb Nvidia 640M, 2GB AMD M290, 1.5GB Intel HD 4000 or greater",14.0
+80,windows,24.99,6.0,Intel® UHD Graphics 630 / NVIDIA® GeForce® GTX 660 2GB / AMD Radeon™ HD 7850 2GB,60.0
+81,windows,0.0,16.0,NVIDIA GeForce GTX 1060 / AMD RX 580 / Intel Arc A380,70.0
+82,windows,0.0,8.0,"NVIDIA GeForce GTX 750TI, Intel Arc A380, AMD HD 6950 or equivalent",90.0
+83,windows,27.99,8.0,"Nvidia GTX 1650/GTX 1050-ti, or AMD RX 470/RX 570, or equivalent performance &amp; VRAM",20.0
+84,windows,9.99,,AMD HD 6850 ; NVIDIA GeForce GTS 450,43.0
+85,windows,9.29,12.0,NVIDIA GeForce GTX 1060 3GB or AMD Radeon RX 570 4GB,20.0
+86,windows,4.99,2.0,"NVIDIA GeForce 6 series, ATI 1300XT series",10.0
+87,windows,29.99,8.0,NVIDIA GeForce GTX 960 2GB / AMD Radeon R7 370 2GB,60.0
+88,windows,0.0,8.0,NVIDIA® GeForce® GTX 650 Ti or ATI Radeon™ HD 7850,40.0
+88,mac,0.0,8.0,Radeon Pro 450,40.0
+89,windows,35.0,8.0,"DirectX 11 capable GPU with 1GB VRAM - GeForce GTX 750 Ti, Radeon R7 360 or Intel UHD Graphics 730",5.0
+89,mac,35.0,8.0,,5.0
+89,linux,35.0,8.0,"DirectX 11 capable GPU with 1GB VRAM - GeForce GTX 750 Ti, Radeon R7 360 or Intel UHD Graphics 730",5.0
+90,windows,7.99,8.0,Nvidia GeForce GTX 660 or AMD R7 260x,50.0
+91,windows,27.99,4.0,Intel HD Graphics 4000 or other shader model 4.0,1.0
+91,mac,27.99,4.0,Intel HD Graphics 4000 or other shader model 4.0,1.0
+91,linux,27.99,4.0,Intel HD Graphics 4000 or other shader model 4.0,1.0
+92,windows,0.0,4.0,Integrated graphics,0.34
+92,mac,0.0,4.0,Integrated graphics,0.34
+93,windows,5.99,1.0,GeForce GT 740 (2048 MB) or equivalent | Radeon HD 5770 (1024 MB),0.49
+93,mac,5.99,8.0,AMD Radeon R9 M390,0.49
+94,windows,13.99,8.0,GeForce GTX 1060 6GB or Radeon RX 580,8.0
+95,windows,29.99,8.0,"NVidia GTX 970, AMD RX 470, OR Intel Arc A380",110.0
+96,windows,3.99,8.0,NVIDIA GTX 670 2GB/AMD Radeon HD 7870 2GB or better,55.0
+97,windows,59.99,8.0,NVIDIA GTX 1060 3 GB / AMD Radeon RX 590,100.0
+98,windows,0.0,4.0,"NVIDIA GTX 1050 Ti or equivalent, 4GB VRAM, Intel Integrated Graphics not supported",8.0
+99,windows,9.89,2.0,"256 MB ATI HD2600 XT or better, 256 MB nVidia 7900 GS or better, or Core i3 or better integrated gra",8.0
+99,mac,9.89,2.0,Radeon HD 2600,8.0
+99,linux,9.89,4.0,Radeon HD 6450,10.0
+100,windows,9.99,8.0,"NVIDIA GeForce GTX 1050Ti (4GB), GTX 1060 (3GB), GTX 1650 (4GB) or AMD Radeon R9 280(3GB), AMD Radeo",80.0
+101,windows,11.24,4.0,NVIDIA® GeForce® GTX 550 or ATI™ Radeon™ HD 6XXX or higher,60.0
+101,mac,11.24,8.0,HD Graphics 5000 or Radeon R9 M290X,20.0
+102,windows,0.0,4.0,NVIDIA GeForce® GTX 970 / AMD Radeon™ R9 290 equivalent or greater,1.0
+103,windows,19.79,6.0,NVIDIA® GeForce® GTX 470 @ 1GB / ATI® Radeon™ HD 6970 @ 1GB,100.0
+103,mac,19.79,8.0,ATI® Radeon™ M295X @ 2GB,150.0
+104,windows,13.49,8.0,"NVIDIA GTX 1650 Super or AMD Radeon RX 5500 XT, with a minimum of 4GB of VRAM",75.0
+105,windows,13.99,3.0,Geforce 9600 GT or AMD HD 3870 512MB or higher,4.0
+105,mac,13.99,4.0,Intel HD Graphics 4000 or higher (requires Metal),4.0
+106,windows,6.99,8.0,GTX 970,1.0
+107,windows,2.49,2.0,"1Gb Video Memory, capable of OpenGL 3.0+ support (2.1 with ARB extensions acceptable)",1.0
+107,mac,2.49,2.0,"1Gb Video Memory, capable of OpenGL 3.0+ support (2.1 with ARB extensions acceptable)",1.0
+107,linux,2.49,2.0,"1Gb Video Memory, capable of OpenGL 3.0+ support (2.1 with ARB extensions acceptable)",1.0
+108,windows,15.99,8.0,AMD Radeon RX 560 with 4GB VRAM / NVIDIA GeForce GTX 1050 Ti with 4GB VRAM,
+109,windows,49.99,8.0,NVIDIA GeForce® GTX 1050 / NVIDIA GeForce® GTX 660 2GB or AMD Radeon™ RX 560 / HD 7850 2GB,50.0
+110,windows,1.99,,,
+110,linux,1.99,,,
+111,windows,19.99,8.0,"Nvidia GTX 1060 6GB, AMD Radeon RX 580 with at least 6GB of VRAM",65.0
+112,windows,1.99,,,
+112,linux,1.99,,,
+113,windows,4.99,8.0,NVIDIA GeForce GTX 660 or AMD Radeon RX 460 or Intel HD 630 (2GB VRAM),25.0
+113,mac,4.99,8.0,Intel HD 630 or similar (2GB VRAM),25.0
+113,linux,4.99,8.0,Intel HD 630 or similar (2GB VRAM),25.0
+114,windows,9.99,8.0,NVIDIA® GeForce® GTX 960 or AMD Radeon™ RX 460,26.0
+115,windows,39.99,8.0,Graphics card (AMD): AMD Radeon™ HD 7850 2GB Graphics card (NVIDIA): NVIDIA GeForce® GTX 660 2GB,50.0
+116,windows,17.49,4.0,GeForce GTX 560 Or Equivalent,3.0
+117,windows,12.49,2.0,Nvidia 450 GTS / Radeon HD 5750 or better,0.49
+117,mac,12.49,2.0,OpenGL 3.2+,0.49
+117,linux,12.49,2.0,Nvidia 450 GTS / Radeon HD 5750 or better,0.49
+118,windows,0.0,2.0,ATI or NVidia card w/ 512 MB RAM (not recommended for Intel HD Graphics cards),5.0
+118,mac,0.0,4.0,"512Mb AMD 4850, 512Mb Nvidia GT130, Intel HD4000 (See Notes for more details)",15.0
+118,linux,0.0,4.0,"NVIDIA 640 (1GB), AMD R9 270, Intel Iris Pro 6200 or better",16.0
+119,windows,4.99,0.5,3D graphics card with 64MB RAM,0.1
+119,mac,4.99,1.0,NVIDIA GeForce 8600M / ATi Radeon 2400 or better,1.0
+119,linux,4.99,1.0,NVIDIA GeForce 6600GT / ATi Radeon 2400 or better,1.0
+120,windows,3.99,8.0,Nvidia GeForce GTX 780 or AMD HD 7950 with 3GB VRAM minimum (Support of Vulkan 1.1 required),55.0
+121,windows,9.99,4.0,"Nvidia® GeForce™ GTX 460 or AMD® ATI Radeon™ HD 5870  (1GB VRAM), or AMD® Radeon™  RX Vega 11 or Int",10.0
+121,mac,9.99,8.0,Nvidia® GeForce™ GT 750M or equivalent AMD®  card with 1GB Vram,10.0
+121,linux,9.99,4.0,"Nvidia® GeForce™ GTX 460 or AMD® ATI Radeon™ HD 5870  (1GB VRAM), or AMD® Radeon™  RX Vega 11 or Int",12.0
+122,windows,1.99,4.0,NVIDIA GTX 660 / ATI HD7870 - 1GB VRAM,140.0
+123,windows,17.99,8.0,NVIDIA® GeForce® GTX 1050 Ti / AMD Radeon™ RX 560 (4GB VRAM),60.0
+124,windows,12.24,4.0,NVIDIA® GeForce® GT 420 or ATI™ Radeon™ HD 6850 or Intel® HD Graphics 4000 or better with 2 GB VRAM,15.0
+125,windows,1.99,2.0,Video card must be 128 MB or more and with support for Pixel Shader 2.0b (ATI Radeon X800 or higher ,8.0
+125,linux,1.99,2.0,"nVidia GeForce 8600/9600GT, ATI/AMD Radeon HD2600/3600 (Graphic Drivers: nVidia 310, AMD 12.11), Ope",8.0
+126,windows,8.99,8.0,"AMD Radeon R9 285, NVIDIA GeForce GTX 660 (2GB VRAM with Shader Model 5.0) (MORE DETAILS HERE)",
+127,windows,17.99,8.0,"NVIDIA GeForce GTX 650 Ti, 2 GB | AMD Radeon R7 360, 2 GB",10.0
+127,mac,17.99,,,10.0
+128,windows,4.49,2.0,256 MB graphics memory and directx 9.0c compatible gpu,3.0
+128,mac,4.49,2.0,,3.0
+128,linux,4.49,2.0,256 MB graphics memory and opengl 2.1 compatible gpu,3.0
+129,windows,19.99,8.0,NVIDIA GTX 960 (4 GB) or AMD R9 290X (4 GB),70.0
+130,windows,12.74,1.0,"OpenGL 2.1 compatible graphics card, integrated graphics",0.15
+130,mac,12.74,1.0,4 GB RAM,0.15
+131,windows,0.0,4.0,128 MB of Video RAM and support for Pixel Shader 3.0. Supported Video Cards: NVIDIA GeForce 6600 or ,26.0
+132,windows,5.99,1.5,256MB Nvidia 7900 / 256MB ATI X1900,22.0
+133,windows,0.0,16.0,Nvidia Geforce GTX 1050 Ti / AMD Radeon RX 560,110.0
+134,windows,1.99,,,
+134,mac,1.99,,,
+134,linux,1.99,,,
+135,windows,3.99,8.0,"AMD Radeon HD 7750, NVIDIA GeForce GTX 650 or Equivalent",55.0
+136,windows,8.99,8.0,NVIDIA GeForce GTX 670 or AMD R9 270 (2GB VRAM with Shader Model 5.0 or better),40.0
+137,windows,7.49,8.0,"NVIDIA® GeForce® GTX 760 or AMD Radeon™ R7 260x with 2GB Video RAM, or better",35.0
+138,windows,4.99,2.0,"DirectX 10.1 (e.g. AMD Radeon HD 6450, Nvidia GeForce GT 460)",15.0
+139,windows,0.0,2.0,Intel HD 520,0.2
+139,mac,0.0,,,
+139,linux,0.0,,,
+140,windows,59.99,8.0,"AMD Radeon RX 560,Nvidia GeForce GTX 1050 Ti",100.0
+141,windows,5.59,8.0,NVIDIA GeForce GTX 1050 ti or AMD R9 380,4.0
+142,windows,3.74,2.0,Open GL 3.2+ Compliant,2.0
+142,mac,3.74,2.0,Open GL 3.2+ Compliant,2.0
+142,linux,3.74,2.0,Open GL 3.2+ Compliant,2.0
+143,windows,4.99,1.0,"128MB of video memory, 16-bit or 32-bit color quality",
+143,mac,4.99,1.0,"64MB of video memory, 16-bit or 32-bit color quality",
+144,windows,5.99,8.0,"Nvidia GPU GeForce GTX 660, AMD GPU Radeon HD 7870",70.0
+145,windows,4.99,4.0,512MB VRAM,1.0
+145,mac,4.99,4.0,"OpenGL 3.2 compatible, 512 MB VRAM",1.0
+145,linux,4.99,4.0,"OpenGL 3.2 compatible, 512 MB VRAM",1.0
+146,windows,23.99,8.0,"6 GB VRAM, AMD Radeon RX 580 / Nvidia GeForce GTX 1060",75.0
+147,windows,9.89,2.0,"256 MB ATI HD2600 XT or better, 256 MB nVidia 7900 GS or better, or Core i3 or better integrated gra",8.0
+147,mac,9.89,2.0,Radeon HD 2600,8.0
+147,linux,9.89,4.0,Radeon HD 6450,10.0
+148,windows,6.79,8.0,NVIDIA GeForce GTX 670 or AMD R9 270 (2GB VRAM with Shader Model 5.0 or better),4.0
+148,mac,6.79,8.0,Intel Iris Plus Graphics 640,3.0
+149,windows,7.49,8.0,Nvidia GTX 950 | AMD R7 370,20.0
+150,windows,7.49,2.0,DirectX10 Compatible ATI Radeon HD 3870 / NVIDIA 8800 GT / Intel HD 3000 Integrated Graphics,20.0
+150,mac,7.49,4.0,ATI Radeon HD 3870 / NVidia Geforce 640M / Intel HD4000,30.0
+150,linux,7.49,4.0,NVidia/AMD OpenGL 4.1/DirectX 10.0 level compatible,20.0
+151,windows,2.99,6.0,NVIDIA GTX 650 2GB or AMD HD7770 2GB,25.0
+151,mac,2.99,8.0,"2GB Nvidia 680MX, 2GB AMD R9 M290, 1.5GB Intel Iris Graphics 540 or better (see notes for more detai",27.0
+151,linux,2.99,8.0,"2GB AMD R9 285 (GCN 3rd Gen and above), 2GB Nvidia GTX 680 or better",28.0
+152,windows,7.99,4.0,GeForce GTX 550 Ti (3072 VRAM); Radeon HD 6850 (1024 VRAM),3.0
+152,mac,7.99,8.0,Intel HD Graphics 6000 or equivalent; Radeon HD 6750M (512 VRAM) or equivalent,3.0
+152,linux,7.99,4.0,GeForce GTX 550 Ti (3072 VRAM); Radeon HD 6850 (1024 VRAM),3.0
+153,windows,38.49,16.0,NVIDIA® GeForce® GTX 1660(VRAM 6GB) or AMD Radeon™ RX 5500 XT(VRAM 8GB),75.0
+154,windows,4.99,4.0,Direct X 11.0 compliant video card with 1GB RAM (NVIDIA® GeForce® 560 or AMD Radeon™ 6870),180.0
+154,mac,4.99,4.0,AMD Radeon,180.0
+155,windows,10.99,8.0,NVIDIA Geforce GTS 450 / AMD Radeon HD 5570,10.0
+155,mac,10.99,8.0,Radeon Pro 555X,11.0
+156,windows,5.99,6.0,AMD Radeon™ HD 7970 or NVIDIA GeForce GTX 680 2 GB,75.0
+157,windows,7.49,8.0,Intel HD 4600 (AMD or NVIDIA equivalent),3.0
+157,mac,7.49,8.0,Intel HD 4600 (AMD or NVIDIA equivalent),3.0
+157,linux,7.49,8.0,Intel HD 4600 (AMD or NVIDIA equivalent),3.0
+158,windows,3.99,6.0,Graphics: NVIDIA GeForce GTX 660 (2 GB Memory Minimum)  | AMD Radeon HD 7870 (2 GB Memory Minimum),45.0
+159,windows,0.0,8.0,AMD RX 570 or Nvidia GTX 1050 Ti,50.0
+160,windows,0.0,,,0.34
+160,mac,0.0,,,0.34
+160,linux,0.0,,,0.34
+161,windows,15.99,4.0,NVIDIA GeForce GTX 770 VRAM 2GB or AMD Radeon R9 270X VRAM 2GB,50.0
+162,windows,4.99,6.0,2 GB Dedicated Video Card or Greater,35.0
+162,linux,4.99,4.0,2 GB Dedicated Video Card or Greater,35.0
+163,windows,3.74,2.0,512 MB NVIDIA GeForce 9800GTX / ATI Radeon HD 3xxx series,5.0
+163,mac,3.74,4.0,GeForce GT 750M / Intel Iris Pro 5200 / Radeon HD 3xxx,5.0
+163,linux,3.74,4.0,GeForce GT 750M / 9800GTX / Radeon HD 3xxx. OpenGL 3.2+,5.0
+164,windows,9.99,4.0,"DX10 (SM 4.0) capable, 512MB VRAM",3.0
+164,mac,9.99,4.0,SM 4.0 512MB VRAM,3.0
+164,linux,9.99,4.0,SM 4.0 512MB VRAM,3.0
+165,windows,13.99,4.0,HD4400,25.0
+166,windows,1.49,8.0,2GB RAM,0.5
+166,mac,1.49,8.0,2GB RAM,0.5
+167,windows,14.99,6.0,Geforce GTS 450 or equivalent or better,2.0
+168,windows,39.99,6.0,"GeForce GTX 460, 1 GB / Radeon HD 6870, 1 GB",8.0
+169,windows,8.99,4.0,Discrete Non Mobile GPU with 1 GB Ram,2.0
+170,windows,29.99,8.0,"NVIDIA® GeForce® GTX 960 (3GB), Intel® Arc™ A380, or ATI Radeon™ RX 470",100.0
+171,windows,4.99,2.0,Intel HD 4000,1.17
+171,mac,4.99,2.0,OpenGL 3.0+ (2.1 with ARB extensions acceptable),1.17
+171,linux,4.99,2.0,OpenGL 3.0+ (2.1 with ARB extensions acceptable),1.17
+172,windows,9.99,8.0,Geforce 750/Radeon R9 270X or higher,35.0
+173,windows,4.99,4.0,Nvidia® GeForce™ GTX 460 / AMD® Radeon™ HD 5850,6.0
+173,mac,4.99,4.0,"ATI Radeon HD 6750 / NVIDIA GeForce 320 / NVIDIA GeForce 9600 or higher, 1024MB graphics memory requ",6.0
+173,linux,4.99,4.0,Nvidia® GeForce™ GTX 460 / AMD® Radeon™ HD 5850,6.0
+174,windows,0.0,2.0,DirectX 11 compliant graphics card with 256 MB of VRAM,8.0
+174,mac,0.0,2.0,,8.0
+175,windows,14.99,5.0,NVIDIA GTX 460 1GB | AMD Radeon HD 5770 1GB | Intel HD4000 @720p,60.0
+175,mac,14.99,8.0,"2GB Nvidia 680MX, 2GB AMD R9 M290, 1.5GB Intel Iris Graphics 540 or better (see notes for more detai",60.0
+175,linux,14.99,6.0,"2GB Nvidia GTX 680 or better, 2GB AMD R9 285 (GCN 3rd Gen) or better",60.0
+176,windows,1.99,1.0,,0.39
+176,mac,1.99,,,
+177,windows,3.74,4.0,Video card must be 512 MB or more and should be a DirectX 9-compatible with support for Pixel Shader,10.0
+177,mac,3.74,4.0,ATI Radeon HD 2400 or better / NVIDIA 8600M or better,10.0
+177,linux,3.74,4.0,"NVIDIA GeForce 8600/9600GT, ATI/AMD Radeon HD2600/3600 (Graphic Drivers: nVidia 310, AMD 12.11), Ope",10.0
+178,windows,2.99,4.0,"GeForce GTX 660, Radeon R7 370 or equivalent with 2 GB of video RAM",8.0
+178,mac,2.99,16.0,"4GB AMD Radeon Pro 5300M, Radeon Pro 560X or better",10.0
+179,windows,14.99,8.0,NVIDIA GeForce GTX 660 | AMD Radeon HD 7870 | Intel Arc A310 | Intel Iris Plus G7 | AMD Radeon Vega ,20.0
+179,mac,14.99,8.0,AMD Radeon R9 M380 2GB or better (for Intel systems) | Intel Iris Plus G7 | AMD Radeon Vega 11 | App,20.0
+179,linux,14.99,8.0,NVIDIA GeForce GTX 660 | AMD Radeon HD 7870 | Intel Arc A310 | Intel Iris Plus G7 | AMD Radeon Vega ,20.0
+180,windows,9.99,8.0,AMD Radeon RX 560 with 4GB VRAM ／ NVIDIA GeForce GTX 1050 Ti with 4GB VRAM,
+181,windows,0.0,6.0,nVidia GeForce GTX 460 series or higher,20.0
+182,windows,2.99,6.0,NVIDIA GeForce GTX 460 or AMD Radeon HD 5870,60.0
+183,windows,12.49,12.0,NVIDIA GeForce GTX 960 4GB/AMD Radeon R9 380 4GB,60.0
+184,windows,0.0,6.0,1280x720; Nvidia®Geforce® GT 640  Intel UHD 630  AMD Radeon™ R7 240,67.2
+185,windows,0.99,0.12,32MB GeForce 2 or Radeon Video Card,10.0
+185,linux,0.99,0.12,32MB GeForce 2 or Radeon Video Card,10.0
+186,windows,3.49,8.0,AMD: Radeon 7970/Radeon R9 280x or Equivalent; NVIDIA: GeForce GTX 760 or Equivalent,50.0
+187,windows,2.99,3.0,GeForce GTS 250 or Radeon HD 4830,80.0
+188,windows,0.0,8.0,Nvidia GeForce GTX 780 (3 GB) or AMD Radeon R9 290 (4GB),100.0
+189,windows,4.49,8.0,GeForce GTX 670 / GeForce GTX 1050 / AMD Radeon HD 7870,59.0
+189,mac,4.49,16.0,Radeon Pro 560,
+189,linux,4.49,8.0,GTX 670 | Radeon R9 380 - 4GB VRAM,
+190,windows,11.99,4.0,"NVIDIA GT 630 / 650m, AMD Radeon HD6570 or equivalent",2.0
+191,windows,0.0,4.0,AMD Radeon HD 7750 | NVIDIA Geforce GTX 260,0.5
+192,windows,8.99,8.0,NVIDIA GeForce GTX 760/AMD Radeon HD 7970,40.0
+193,windows,23.99,8.0,NVIDIA GTX 950 or AMD Radeon RX 470,75.0
+194,windows,0.89,2.0,DirectX® 9 Compatible Graphics Card,2.0
+194,mac,0.89,2.0,Intel® HD Graphics or better,2.0
+195,windows,39.99,8.0,NVIDIA GeForce GTX 1060 6 GB / AMD Radeon RX 5600 XT 6 GB / Intel Arc A380 6 GB,55.0
+196,windows,15.74,12.0,"NVIDIA GeForce GTX 750 Ti (Maxwell or newer), 2 GB or AMD Radeon R7 360, 2 GB",19.0
+197,windows,2.49,,Radeon HD5450 or better; 256 MB or higher,0.49
+197,mac,2.49,4.0,256 MB NVidia or ATI graphics card,0.5
+197,linux,2.49,,Radeon HD5450 or better; 256 MB or higher,0.49
+198,windows,14.99,8.0,NVIDIA GeForce GTX 1060 or similar. 4 Gb VRAM.,12.0
+199,windows,13.39,8.0,Intel Iris Xe Graphics or equivalent,30.0
+200,windows,19.99,4.0,Nvidia GTX 460,10.0
+201,windows,1.49,4.0,NVIDIA GeForce GTX950 / GTX1050 with 2 GB VRAM | AMD Radeon R9 270 / R9 370 / RX460 with 2 GB VRAM,90.0
+202,windows,3.99,2.0,DirectX 11 compatible video card (integrated or dedicated with min 512MB memory),20.0
+202,mac,3.99,4.0,An OpenGL supported GPU,20.0
+203,windows,1.99,0.5,DirectX 8-compatible graphics card with at least 32MB of video memory,0.24
+203,mac,1.99,1.0,,0.13
+203,linux,1.99,0.5,,0.13
+204,windows,2.99,8.0,NVIDIA GeForce GTX 670 (2GB) / AMD Radeon HD 7870 (2GB),54.0
+205,windows,0.0,6.0,NVIDIA GeForce GTX 660 1GB,15.0
+205,linux,0.0,6.0,NVIDIA GeForce GTX 660 1GB,15.0
+206,windows,3.99,4.0,"512MB Video RAM (1GB Video RAM), DirectX9c (DirectX11) Shader Model 3.0 (Shader Model 5.0)",15.0
+207,windows,9.99,4.0,Intel 4xxx Series w/ 512MB VRAM or better,7.0
+207,mac,9.99,4.0,Intel HD Graphics 5000,7.0
+207,linux,9.99,4.0,Intel 4xxx Series w/ 512MB VRAM or better,7.0
+208,windows,1.99,4.0,"Nvidia GTX 750 Ti 2 GB, AMD Radeon R7 260X 2 GB, or better",20.0
+208,mac,1.99,8.0,Radeon HD7950 3GB / NVIDIA GeForce GTX 750m 1GB,10.0
+208,linux,1.99,4.0,NVIDIA Geforce 460 / AMD 5850 with 2GB VRAM,10.0
+209,windows,17.99,8.0,"Nvidia GeForce GTX 650 Ti, 2 GB | AMD Radeon R7 360, 2 GB",41.0
+210,windows,12.49,4.0,GeForce GTX 560 Ti (1024 VRAM); Radeon HD 7750 (1024 VRAM),4.0
+210,mac,12.49,4.0,AMD Radeon R9 M390   (2048 VRAM) or equivalent,2.0
+211,windows,39.99,4.0,NVIDIA® GeForce  GTX 465 / ATI Radeon TM HD 6870,23.0
+212,windows,5.99,6.0,NVIDIA GeForce GTX 660 or AMD R9 270 (2048 MB VRAM with Shader Model 5.0 or better),42.0
+213,windows,0.0,8.0,NVIDIA GTX 660 2GB or AMD Radeon HD 7850 2GB,50.0
+214,windows,19.99,1.0,Direct X 9.0c Capable GPU,2.0
+215,windows,29.99,16.0,"NVIDIA GeForce GTX 1060 (6GB), AMD Radeon RX 580",100.0
+216,windows,15.99,8.0,Nvidia GeForce GTX 780 (3 GB) or AMD Radeon R9 290 (4 GB),70.0
+217,windows,17.99,12.0,GTX 1060 / RX 580 - 6GB VRAM,
+218,windows,4.99,6.0,"AMD HD 7870, 2 GB / NVIDIA GTX 660, 2 GB",70.0
+219,windows,2.99,4.0,"128MB, OpenGL 3+",0.2
+219,mac,2.99,4.0,"128MB, OpenGL 3+",0.2
+219,linux,2.99,4.0,"128MB, OpenGL 3+",0.2
+220,windows,1.99,2.0,"GeForce GTX 260, Radeon HD 5770, 1024 MB, Shader Model 3.0",
+220,mac,1.99,2.0,"GeForce GTX 260, Radeon HD 5770, 1024 MB, Shader Model 3.0",
+220,linux,1.99,2.0,"GeForce GTX 260, Radeon HD 5770, 1024 MB, Shader Model 3.0",
+221,windows,0.0,4.0,Nvidia GeForce 8800 GT,30.0
+222,windows,41.99,16.0,"AMD Radeon RX 5700, NVIDIA GeForce 1070 Ti",125.0
+223,windows,11.99,6.0,Pixel shader 5.0 capable card,14.0
+224,windows,4.99,8.0,NVIDIA® GeForce™ GTX 670 or NVIDIA® GeForce™ GTX 1050 / AMD® Radeon™ HD 7950 or AMD® Radeon™ R9 270,
+225,windows,3.74,2.0,512MB NVIDIA GeForce 6800 series or ATI Radeon X800 series or better,5.0
+226,windows,7.99,8.0,Any DirectX 11 or 12 compatible card,25.0
+227,windows,7.99,8.0,NVIDIA® GeForce® GTX 960 or AMD Radeon™ RX 460,24.0
+228,windows,13.99,8.0,GTX 960 / R9 280,4.0
+229,windows,7.99,8.0,NVIDIA GeForce GT 1030 (DDR4) / AMD Radeon RX 550,36.0
+230,windows,1.79,2.0,Relatively modern dedicated graphics card (Vulkan support required),0.49
+230,linux,1.79,2.0,Relatively modern dedicated graphics card (Vulkan support required),0.29
+231,windows,19.99,4.0,NVIDIA GeForce GTX 650 (2GB) or better (DirectX 11 card Required),28.0
+232,windows,35.99,16.0,Nvidia GeForce GTX 1060 6GB / AMD Radeon RX 580 8GB / Intel Arc A750,160.0
+233,windows,2.99,8.0,NVIDIA GTX 680 or AMD equivalent,40.0
+234,windows,2.49,4.0,GeForce GTX 560 / AMD R7-260X,6.0
+234,mac,2.49,4.0,AMD Radeon R9 M390,6.0
+235,windows,3.99,8.0,NVIDIA GTX 780 3GB /AMD Radeon R9 285 2GB or equivalent,96.0
+236,windows,27.99,8.0,nVidia GTX 1060 / AMD RX 580 with 6GB of VRAM,22.0
+237,windows,7.49,8.0,Intel HD 530 or better,15.0
+237,mac,7.49,8.0,Intel Iris Pro 650 or better,15.0
+238,windows,14.99,6.0,Nvidia GTX 900/AMD RX 400 series | Intel Iris Xe Graphics,120.0
+238,mac,14.99,8.0,Apple M1 (7‑Core GPU) or better,125.0
+238,linux,14.99,8.0,NVIDIA GeForce GTX 970 4GB or AMD Radeon RX 470 4GB,125.0
+239,windows,4.99,2.0,512MB Direct3D 10 capable video card (GeForce 8800 GT or Radeon HD 2900XT),30.0
+239,mac,4.99,,,
+239,linux,4.99,,,
+240,windows,14.99,6.0,Nvidia GTX 960 or AMD equivalent,1.0
+241,windows,0.0,8.0,NVIDIA GeForce GTX 1050 Ti or AMD Radeon RX 570,100.0
+242,windows,5.99,4.0,"1GB ATI Radeon HD 5770, 1GB NVIDIA GeForce GTX 460 or better",45.0
+242,mac,5.99,8.0,"1GB AMD 5750, Nvidia 650M, 1.5GB Intel Iris Pro 6200 (See Notes for more details)",45.0
+242,linux,5.99,4.0,"NVIDIA 650 (1GB), AMD R9 270 (2GB) or better",45.0
+243,windows,3.99,0.5,,0.02
+244,windows,9.99,8.0,NVIDIA GeForce GTX 1650 or Radeon RX 580,115.0
+245,windows,0.0,8.0,Nvidia GeForce GTX 1060 / Radeon RX 580,20.0
+246,windows,17.99,16.0,NVIDIA GeForce GTX 1060 3GB / AMD Radeon RX 480 4GB,80.0
+247,windows,15.99,8.0,"Dedicated graphics card, GTX 750 Ti 2GB",5.0
+248,windows,3.99,6.0,NVIDIA GeForce 450 or higher with 1GB Memory,4.0
+248,mac,3.99,6.0,Nvidia or ATi GPU with 1GB Memory,4.0
+248,linux,3.99,6.0,NVIDIA GeForce 450 or higher with 1GB Memory,4.0
+249,windows,4.49,2.0,GeForce 7600 GS (512 MB) or equivalent,2.0
+249,linux,4.49,2.0,GeForce 7600 GS (512 MB) or equivalent,2.0
+250,windows,14.99,6.0,"Nvidia GeForce GTX 660, 2 GB | AMD Radeon HD 7870, 2 GB",8.0
+251,windows,19.99,4.0,DirectX 9/OpenGL 4.1 capable GPU,2.0
+251,mac,19.99,4.0,DirectX 9/OpenGL 4.1 capable GPU,2.0
+252,windows,2.49,0.5,,0.34
+252,mac,2.49,0.5,,0.44
+253,windows,4.99,8.0,NVIDIA GTX 970 / AMD Radeon R9 290,10.0
+253,mac,4.99,8.0,3GB Video RAM,10.0
+254,windows,1.49,3.0,ATI or nVidia card with 512 MB RAM (not supported on Intel integrated graphics),2.0
+254,mac,1.49,4.0,ATI or nVidia card with 512 MB RAM (not supported on Intel integrated graphics),2.0
+255,windows,17.49,4.0,"2 GB memory (dedicated VRAM or shared RAM), Shader Model 2.0+",2.0
+255,mac,17.49,4.0,"2 GB memory (dedicated VRAM or shared RAM), OpenGL 3.0+ support",2.0
+255,linux,17.49,4.0,"2 GB memory (dedicated VRAM or shared RAM), OpenGL 3.0+ support",2.0
+256,windows,4.99,1.0,64 MB DX9 Compliant,2.0
+256,mac,4.99,,Nvidia or ATI GPU (Intel GPUs unsupported),
+256,linux,4.99,1.0,"Nvidia, ATI, or Intel GPU with hardware-accelerated drivers",2.0
+257,windows,1.99,4.0,"Nvidia GTX 750 Ti 2 GB, AMD Radeon R7 260X 2 GB, or better",20.0
+257,mac,1.99,8.0,Radeon HD7950 3GB / NVIDIA GeForce GTX 750m 1GB,
+257,linux,1.99,4.0,NVIDIA Geforce 460 / AMD 5850 with 2GB VRAM,10.0
+258,windows,2.39,2.0,Intel HD Graphics 4000 or better,2.0
+258,mac,2.39,2.0,Intel HD Graphics 4000 or better,2.0
+258,linux,2.39,2.0,Intel HD Graphics 4000 or better,2.0
+259,windows,9.99,4.0,1GB (AMD Radeon HD 5550 or Nvidia GeForce GT 430),35.0
+259,mac,9.99,4.0,"1GB AMD 5750, 1GB Nvidia 650M, 1.5 GB Intel Iris Pro 5200 (See Notes for more details)",35.0
+259,linux,9.99,4.0,Nvidia 6xx series (driver version: 355.11),35.0
+260,windows,0.99,4.0,Integrated graphics from 2020 or later. Shader Model 3.0 required,0.15
+260,mac,0.99,,,
+261,windows,4.99,4.0,2GB AMD Radeon HD 7770 / 2GB NVIDIA GeForce GTX 670,25.0
+261,mac,4.99,8.0,"2GB NVIDIA 680MX, 2GB AMD R9 M290, 1.5GB Intel Iris Pro 5200 (see notes for more details)",27.0
+262,windows,2.49,4.0,GeForce GTX 260 or Radeon HD 4850,4.0
+262,mac,2.49,4.0,Nvidia GeForce GT 640M,4.0
+262,linux,2.49,4.0,GeForce GTX 260 or Radeon HD 4850,4.0
+263,windows,5.99,8.0,NVIDIA GeForce GTX 780 / AMD Radeon R9 280X,42.0
+263,mac,5.99,,,
+264,windows,7.49,4.0,NVIDIA GeForce GTX 260 / AMD Radeon HD 5750. OpenGL 3.3,25.0
+264,mac,7.49,4.0,NVIDIA GeForce GTX 260 / AMD Radeon HD 5750. OpenGL 3.3,25.0
+264,linux,7.49,4.0,NVIDIA GeForce GTX 260 / AMD Radeon HD 5750. OpenGL 3.3,25.0
+265,windows,9.99,4.0,Nvidia 8800 GT 512MB | Radeon HD 6570 1GB,2.0
+265,mac,9.99,4.0,"Intel HD Graphics 5000, 1.5GB",
+266,windows,2.49,4.0,Graphics: GTX 1050 / RX 580 or equivalent (4 GB),7.0
+266,mac,2.49,4.0,4GB Video RAM,4.0
+267,windows,1.99,2.0,Radeon X1000/GF 6 - Integrated graphics and very low budget cards might not work.,3.0
+267,mac,1.99,1.0,Radeon X1000/GeForce 6 (Integrated Intel Graphics not supported),2.0
+267,linux,1.99,2.0,Radeon X1000/GeForce 6 - Integrated graphics and low budget cards might not work.,3.0
+268,windows,1.49,3.0,ATI or nVidia card with 512 MB RAM,2.0
+268,mac,1.49,4.0,512 MB nVidia or ATI graphics card,2.0
+269,windows,2.79,4.0,NVIDIA GeForce GT 610,2.0
+269,mac,2.79,4.0,Intel Iris Graphics,2.0
+270,windows,11.99,3.0,OpenGL 3.2 or DirectX 9.0c compatible GPU with at least 1GB of VRAM,5.0
+270,mac,11.99,3.0,OpenGL 3.2 compatible GPU with at least 1GB of VRAM,5.0
+270,linux,11.99,3.0,OpenGL 3.2 compatible GPU with at least 1GB of VRAM,5.0
+271,windows,0.74,1.0,Any,0.24
+271,mac,0.74,1.0,Any,
+271,linux,0.74,,,
+272,windows,9.99,4.0,NVIDIA GeForce 450 or higher with 1GB Memory,5.0
+272,mac,9.99,4.0,,5.0
+272,linux,9.99,4.0,NVIDIA GeForce 450 or higher with 1GB Memory,5.0
+273,windows,19.99,4.0,Discrete GPU,2.0
+273,mac,19.99,4.0,Discrete GPU,2.0
+274,windows,0.0,8.0,"Nvidia GTX 1060 6GB or equivalent, integrated graphics not supported",4.0
+274,mac,0.0,8.0,,4.0
+275,windows,3.99,1.0,compatible with OpenGL 3.0,0.49
+275,mac,3.99,1.0,compatible with OpenGL 3.0,0.49
+275,linux,3.99,1.0,compatible with OpenGL 3.0,0.49
+276,windows,11.99,3.0,OpenGL 3.2 compatible GPU with at least 1GB of VRAM,5.0
+276,mac,11.99,3.0,OpenGL 3.2 compatible GPU with at least 1GB of VRAM,5.0
+276,linux,11.99,3.0,OpenGL 3.2 compatible GPU with at least 1GB of VRAM,5.0
+277,windows,2.99,1.0,1 GB RAM,0.1
+277,mac,2.99,,,
+278,windows,19.99,4.0,NVIDIA GeForce GTX 560 1GB / Radeon R7 250X 1GB,5.0
+278,mac,19.99,4.0,ATI Radeon HD 5770 1GB VRAM / Nvidia GeForce 750M / Intel HD 6100,5.0
+278,linux,19.99,4.0,GeForce GTX 660 Ti 2GB,5.0
+279,windows,5.49,2.0,1024x768 High Color +,0.49
+279,mac,5.49,1.0,,0.49
+280,windows,9.89,4.0,Integrated Graphics,13.0
+280,mac,9.89,4.0,Integrated Graphics,13.0
+280,linux,9.89,4.0,Integrated Graphics,13.0
+281,windows,6.79,2.0,GeForce 9800GT Or Equivalent,2.0
+281,mac,6.79,2.0,512MB VRAM Or Greater,2.0
+281,linux,6.79,2.0,GeForce 9800GT Or Equivalent,2.0
+282,windows,2.99,4.0,DX11 or higher capable GPUs,0.59
+282,mac,2.99,4.0,Metal-capable Intel and AMD GPUs,0.59
+282,linux,2.99,4.0,,0.59
+283,windows,3.89,4.0,512MB Shader Model 3.0 Nvidia GeForce 8800 GT or AMD Radeon HD 3870,5.0
+283,mac,3.89,4.0,Intel HD Graphics 5000 or Intel Iris,5.0
+284,windows,2.99,4.0,NVIDIA® GeForce® GTX 460 (1 GB) / AMD® Radeon™ HD 5770 (1 GB),10.0
+284,mac,2.99,4.0,NVIDIA® GeForce® GTX 460 (1 GB) / AMD® Radeon™ HD 5770 (1 GB),10.0
+284,linux,2.99,4.0,NVIDIA® GeForce® GTX 460 (1 GB) / AMD® Radeon™ HD 5770 (1 GB),10.0
+285,windows,8.24,2.0,512 MB display memory,5.0
+285,mac,8.24,2.0,,5.0
+286,windows,2.99,4.0,2GB AMD Radeon HD 7770 / 2GB NVIDIA GeForce GTX 670,25.0
+286,mac,2.99,8.0,"2 GB AMD R9 M290, 1.5 GB Intel Iris Pro 5200 or better",22.0
+287,windows,4.49,2.0,"NVIDIA GeForce GTX 260, ATI Radeon 4870 HD, or equivalent card with at least 512 MB VRAM",5.0
+287,mac,4.49,2.0,"ATI Radeon HD 4850, NVIDIA GeForce GT 120, or equivalent card with at least 512 MB VRAM",5.0
+287,linux,4.49,2.0,"NVIDIA GeForce GTX 260, ATI Radeon 4870 HD, or equivalent card with at least 512 MB VRAM",5.0
+288,windows,4.49,1.0,DirectX 10 compatible video card with shader model 3.0 support,2.0
+288,mac,4.49,1.0,OpenGL 3.0+ support (2.1 with ARB extensions acceptable),2.0
+288,linux,4.49,1.0,OpenGL 3.0+ support (2.1 with ARB extensions acceptable),2.0
+289,windows,3.05,4.0,Integrated graphics,0.68
+289,mac,3.05,4.0,Integrated graphics,0.68
+289,linux,3.05,4.0,Integrated graphics,0.68
+290,windows,2.99,1.5,256MB NVIDIA GeForce 8600 / ATI Radeon HD 2600,10.0
+290,mac,2.99,2.0,AMD HD2600 / Nvidia 9600GT with at least 256 MB VRAM,10.0
+291,windows,2.99,4.0,AMD Radeon 4800 series / Nvidia GTS 250,20.0
+291,mac,2.99,4.0,"1GB Nvidia 650, 1GB AMD 5750, 1.5GB Intel Iris Pro or better",30.0
+292,windows,5.99,4.0,"AMD/NVIDIA dedicated graphic card, with at least 1024MB of dedicated VRAM and with  at least DirectX",5.0
+292,mac,5.99,4.0,"AMD/NVIDIA dedicated graphic card, with at least 1024MB of dedicated VRAM and with  at least DirectX",5.0
+292,linux,5.99,4.0,"AMD/NVIDIA dedicated graphic card, with at least 1024MB of dedicated VRAM and with  at least DirectX",5.0
+293,windows,0.74,2.0,,0.39
+293,mac,0.74,2.0,,0.39
+293,linux,0.74,2.0,,0.39
+294,windows,4.99,4.0,Nvidia GT540,5.0
+294,mac,4.99,4.0,Intel HD Graphics 6000,5.0
+295,windows,0.0,,,0.05
+295,mac,0.0,,,0.11
+295,linux,0.0,,,0.05
+296,windows,3.35,1.0,NVIDIA GeForce 9800 / ATI Radeon HD 2600 XT,1.0
+296,mac,3.35,1.0,Iris Graphics 540,1.0
+297,windows,11.99,0.5,1024 x 768 pixels or higher desktop resolution,0.78
+297,mac,11.99,2.0,Radeon HD 2400 or comparable,0.78
+297,linux,11.99,2.0,Radeon HD 2400 or comparable,0.78
+298,windows,4.93,8.0,"Nvidia GTX 1060 6GB or equivalent, integrated graphics not supported",20.0
+298,mac,4.93,4.0,"Nvidia GTX 750 or equivalent, integrated graphics not supported",20.0
+299,windows,3.59,4.0,"Geforce 9600 GS, Radeon HD4000",3.0
+299,mac,3.59,4.0,"Geforce 9600 GS, Radeon HD4000",3.0
+299,linux,3.59,4.0,"Geforce 9600 GS, Radeon HD4000",3.0
+300,windows,5.99,8.0,Intel(R) HD Graphics 520,8.0
+300,mac,5.99,8.0,Intel(R) HD Graphics 520,8.0
+300,linux,5.99,8.0,Intel(R) HD Graphics 5500 (Broadwell GT2),7.0
+301,windows,1.99,,,
+301,mac,1.99,1.0,"NVIDIA GeForce 8 or higher, ATI X1600 or higher, or Intel HD 3000 or higher",
+301,linux,1.99,4.0,"nVidia GeForce 8600/9600GT, ATI/AMD Radeaon HD2600/3600 (Graphic Drivers: nVidia 310, AMD 12.11), Op",8.0
+302,windows,9.99,2.0,1GB Shader Model 3.0 Compatible (DirectX 9.0c),3.0
+302,mac,9.99,2.0,1GB OpenGL 2.0 Compatible,3.0
+302,linux,9.99,2.0,1GB Shader Model 3.0 Compatible (DirectX 9.0c),3.0
+303,windows,1.99,1.0,Integrated with 128mb of vram,1.0
+303,mac,1.99,,,
+303,linux,1.99,1.0,GeForce 9400,1.0
+304,windows,4.99,10.0,Radeon R9 390X (8192 VRAM) / GeForce GTX 1060 (6144 VRAM),70.0
+304,mac,4.99,16.0,,81.0
+305,windows,0.0,1.0,Direct X 9.0c compatible video card,0.12
+305,mac,0.0,1.0,,0.12
+306,windows,0.0,0.02,,0.39
+306,mac,0.0,0.02,,0.39
+306,linux,0.0,0.02,No 3D acceleration required,0.39
+307,windows,5.24,2.0,Intel HD 4000 or higher,0.71
+307,mac,5.24,16.0,Integrated Intel Graphics,0.72
+308,windows,2.99,4.0,Intel HD 4000,2.0
+308,mac,2.99,4.0,Intel HD 4000,2.0
+309,windows,0.0,4.0,,0.12
+309,mac,0.0,4.0,,0.12
+310,windows,3.99,4.0,2GB Video RAM,4.0
+310,mac,3.99,8.0,2GB Video Ram,4.0
+311,windows,1.11,1.0,,0.04
+311,mac,1.11,1.0,,0.06
+312,windows,2.49,1.0,Dedicated GPU with OpenGL 3.3 support,0.49
+312,mac,2.49,1.0,Dedicated GPU OpenGL 3.3 support,0.49
+312,linux,2.49,0.49,Dedicated GPU OpenGL 3.3 support,
+313,windows,17.39,1.0,Intel HD Graphics 4400,0.49
+313,mac,17.39,8.0,Inted HD Graphics 5000 1536 MB,0.49
+314,windows,7.49,8.0,Radeon Vega 8 / Intel Iris Plus / Geforce GTX 650 / Radeon HD 7770 (2GB VRAM Required),15.0
+315,windows,7.49,8.0,Nvidia GeForce GTX 960 / AMD Radeon R9 380X / Intel Arc A380,24.0
+316,windows,7.49,8.0,GeForce GTX 550 Ti 1 GB / Intel Iris Plus / AMD HD 6770,4.0
+317,windows,2.49,6.0,GeForce GTX 650 or Radeon HD 7770 (2 GB VRAM required),
+318,windows,6.24,8.0,GeForce GT 640 / Radeon HD 7750 / Iris Pro Graphics 580,2.0
+319,windows,7.49,4.0,"GeForce GTX 550 Ti (1 GB), Radeon HD 5770 (1 GB), Intel UHD Graphics 730",5.0

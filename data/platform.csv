@@ -1,0 +1,8 @@
+name,type
+windows,pc
+mac,pc
+linux,pc
+ios,phone
+android,phone
+playstation,console
+xbox,console

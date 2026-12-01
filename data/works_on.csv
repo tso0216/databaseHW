@@ -1,0 +1,295 @@
+dev_id,game_id,role
+1,204,QA tester
+2,147,QA tester
+2,263,composer
+3,61,designer
+3,170,producer
+3,90,programmer
+4,152,artist
+4,251,writer
+4,189,artist
+5,139,QA tester
+6,245,QA tester
+7,173,designer
+7,279,QA tester
+8,97,QA tester
+8,60,QA tester
+8,228,programmer
+9,216,programmer
+9,298,producer
+9,136,designer
+10,197,programmer
+11,117,programmer
+11,119,writer
+12,230,programmer
+13,57,composer
+13,310,programmer
+14,214,designer
+15,186,designer
+16,96,producer
+16,270,artist
+16,193,writer
+17,148,composer
+17,42,producer
+18,254,QA tester
+18,320,designer
+18,317,producer
+19,55,QA tester
+19,163,designer
+20,187,producer
+20,157,composer
+21,136,programmer
+21,48,artist
+21,294,composer
+22,207,producer
+22,46,composer
+23,273,designer
+24,84,designer
+24,16,QA tester
+25,163,artist
+26,39,producer
+26,63,composer
+27,243,artist
+27,163,QA tester
+28,65,QA tester
+28,38,producer
+29,174,designer
+29,315,designer
+29,77,artist
+30,298,programmer
+30,162,QA tester
+31,54,composer
+31,115,producer
+31,149,writer
+32,117,programmer
+32,8,composer
+32,141,producer
+33,312,producer
+33,241,producer
+33,128,QA tester
+34,25,programmer
+34,131,composer
+35,230,composer
+35,138,composer
+35,10,writer
+36,79,writer
+36,200,artist
+36,204,programmer
+37,250,writer
+38,46,QA tester
+39,309,writer
+39,72,programmer
+40,2,writer
+40,110,designer
+41,143,QA tester
+42,162,composer
+43,159,writer
+43,78,writer
+43,7,artist
+44,26,writer
+44,169,designer
+45,254,QA tester
+45,312,QA tester
+46,77,writer
+46,114,designer
+47,38,programmer
+47,123,artist
+47,107,writer
+48,109,designer
+49,248,QA tester
+49,128,programmer
+49,269,programmer
+50,226,producer
+50,266,programmer
+50,106,producer
+51,35,programmer
+51,191,writer
+52,2,composer
+52,102,writer
+52,228,designer
+53,157,QA tester
+54,8,artist
+55,105,artist
+56,285,composer
+56,92,QA tester
+56,290,producer
+57,191,producer
+58,18,producer
+58,229,programmer
+58,9,programmer
+59,48,artist
+59,54,designer
+59,303,artist
+60,249,writer
+61,27,programmer
+62,201,designer
+63,287,producer
+63,139,QA tester
+64,311,composer
+64,13,writer
+64,172,producer
+65,120,artist
+66,213,artist
+66,277,composer
+66,135,QA tester
+67,134,composer
+67,29,composer
+68,25,programmer
+69,125,programmer
+69,19,artist
+69,13,programmer
+70,222,artist
+70,184,programmer
+71,184,writer
+71,129,artist
+72,283,writer
+72,298,designer
+73,241,writer
+74,55,QA tester
+75,286,composer
+76,56,artist
+77,324,producer
+78,52,composer
+79,299,producer
+80,52,writer
+80,212,writer
+81,93,programmer
+81,129,programmer
+81,158,designer
+82,81,composer
+82,297,QA tester
+82,235,programmer
+83,208,QA tester
+83,121,producer
+84,245,QA tester
+84,215,producer
+85,289,programmer
+86,157,producer
+86,227,QA tester
+87,187,designer
+88,58,producer
+89,230,writer
+89,164,composer
+90,156,producer
+90,143,artist
+90,229,designer
+91,317,programmer
+91,145,artist
+92,282,artist
+92,138,producer
+92,183,artist
+93,175,composer
+93,111,producer
+93,6,producer
+94,31,writer
+94,285,producer
+95,16,producer
+95,96,designer
+95,238,producer
+96,270,designer
+96,132,artist
+97,171,QA tester
+97,12,programmer
+97,242,producer
+98,107,programmer
+99,111,QA tester
+100,119,QA tester
+100,92,QA tester
+101,195,composer
+102,154,programmer
+102,216,designer
+102,135,producer
+103,97,QA tester
+104,198,artist
+104,222,QA tester
+104,297,artist
+105,246,artist
+105,124,QA tester
+106,295,QA tester
+106,105,programmer
+107,311,QA tester
+107,75,designer
+107,143,writer
+108,270,QA tester
+108,292,producer
+108,138,producer
+109,195,writer
+109,85,artist
+110,39,composer
+111,5,producer
+112,128,producer
+113,318,designer
+113,203,writer
+114,59,composer
+115,47,QA tester
+116,237,designer
+116,141,programmer
+116,291,programmer
+117,23,programmer
+117,43,designer
+117,3,QA tester
+118,107,writer
+119,207,designer
+119,28,designer
+120,286,composer
+121,125,composer
+121,36,QA tester
+122,98,producer
+122,141,artist
+122,254,producer
+123,159,producer
+124,57,artist
+124,252,producer
+125,196,programmer
+126,170,producer
+126,182,producer
+127,154,artist
+128,323,writer
+128,10,programmer
+129,213,writer
+129,91,programmer
+129,211,producer
+130,276,producer
+130,41,artist
+131,116,producer
+131,306,artist
+131,240,programmer
+132,57,programmer
+132,275,designer
+133,321,producer
+133,220,composer
+133,248,writer
+134,304,QA tester
+135,187,writer
+135,319,producer
+135,249,writer
+136,138,composer
+136,147,QA tester
+136,239,composer
+137,213,programmer
+138,20,QA tester
+138,36,composer
+138,207,artist
+139,64,producer
+139,201,designer
+140,28,QA tester
+140,68,writer
+141,168,QA tester
+142,315,programmer
+142,138,QA tester
+143,148,programmer
+144,150,designer
+144,264,producer
+144,148,QA tester
+145,197,artist
+146,240,programmer
+146,313,artist
+147,13,producer
+147,82,designer
+147,234,artist
+148,153,designer
+148,247,producer
+149,167,designer
+149,2,programmer
+149,228,writer
+150,97,artist
