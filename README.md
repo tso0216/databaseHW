@@ -9,6 +9,8 @@ python3 build.py   # 產生 data/*.csv；亂數種子固定為 42，每次執行
 
 只使用 Python 3 標準函式庫。
 
+`raw/games.json`（約 1 GB）太大，沒有放進 repo。它只用來挑選遊戲，結果已存在 `raw/selected.json`，所以跑 `build.py` 不需要它。若要從頭重新挑選，刪除 `raw/selected.json` 後執行 `fetch.py`，會自動從 [Hugging Face](https://huggingface.co/datasets/FronkonGames/steam-games-dataset) 下載 `games.json`。
+
 ## 真實資料來源
 
 | 來源 | 用途 |
