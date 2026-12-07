@@ -1,0 +1,306 @@
+game_id,media_name,score,review_date,url
+2,Metacritic,90,2013-08-03,https://www.metacritic.com/game/pc/dota-2?ftag=MCD-06-10aaa1f
+2,Destructoid,95,2013-07-19,
+2,IGN,94,2013-08-07,
+2,PC Gamer,90,2013-07-11,
+3,Metacritic,96,2015-04-13,https://www.metacritic.com/game/pc/grand-theft-auto-v?ftag=MCD-06-10aaa1f
+5,Metacritic,83,2011-06-01,https://www.metacritic.com/game/pc/terraria?ftag=MCD-06-10aaa1f
+9,Metacritic,69,2018-02-24,https://www.metacritic.com/game/pc/rust?ftag=MCD-06-10aaa1f
+10,Metacritic,92,2007-10-29,https://www.metacritic.com/game/pc/team-fortress-2?ftag=MCD-06-10aaa1f
+11,Metacritic,94,2022-02-28,https://www.metacritic.com/game/pc/elden-ring?ftag=MCD-06-10aaa1f
+11,IGN,100,2022-03-16,
+11,Gaming Bible,100,2022-03-22,
+11,GamesRadar+,100,2022-02-27,
+12,Metacritic,89,2009-11-30,https://www.metacritic.com/game/pc/left-4-dead-2?ftag=MCD-06-10aaa1f
+14,Metacritic,89,2016-02-29,https://www.metacritic.com/game/pc/stardew-valley?ftag=MCD-06-10aaa1f
+14,Giant Bomb,100,2016-02-26,
+15,Metacritic,79,2012-11-09,https://www.metacritic.com/game/pc/euro-truck-simulator-2?ftag=MCD-06-10aaa1f
+15,PC Gamer,85,2012-10-28,
+15,Gaming Nexus,95,2012-11-02,
+16,Metacritic,93,2015-06-01,https://www.metacritic.com/game/pc/the-witcher-3-wild-hunt?ftag=MCD-06-10aaa1f
+16,GameSpot,100,2015-05-26,
+16,IGN,93,2015-06-04,
+16,Game Trailers,98,2015-05-28,
+18,Metacritic,96,2023-08-10,https://www.metacritic.com/game/pc/baldurs-gate-3?ftag=MCD-06-10aaa1f
+20,Metacritic,86,2020-12-11,https://www.metacritic.com/game/pc/cyberpunk-2077?ftag=MCD-06-10aaa1f
+21,Metacritic,93,2019-12-15,https://www.metacritic.com/game/pc/red-dead-redemption-2?ftag=MCD-06-10aaa1f
+22,Metacritic,88,2020-11-23,https://www.metacritic.com/game/pc/apex-legends?ftag=MCD-06-10aaa1f
+22,GameSpot,90,2020-11-30,
+22,GamesRadar+,100,2020-11-24,
+22,PC Gamer,93,2020-11-29,
+23,Metacritic,85,2018-12-11,https://www.metacritic.com/game/pc/among-us?ftag=MCD-06-10aaa1f
+25,Metacritic,70,2017-09-23,https://www.metacritic.com/game/pc/ark-survival-evolved?ftag=MCD-06-10aaa1f
+26,Metacritic,83,2018-05-23,https://www.metacritic.com/game/pc/the-forest?ftag=MCD-06-10aaa1f
+27,Metacritic,79,2013-09-01,https://www.metacritic.com/game/pc/payday-2?ftag=MCD-06-10aaa1f
+28,Metacritic,69,2013-04-07,https://www.metacritic.com/game/pc/warframe?ftag=MCD-06-10aaa1f
+29,Metacritic,86,2015-07-15,https://www.metacritic.com/game/pc/rocket-league?ftag=MCD-06-10aaa1f
+31,Metacritic,83,2019-10-22,https://www.metacritic.com/game/pc/destiny-2?ftag=MCD-06-10aaa1f
+32,Metacritic,81,2013-09-10,https://www.metacritic.com/game/pc/war-thunder?ftag=MCD-06-10aaa1f
+33,Metacritic,83,2016-05-03,https://www.metacritic.com/game/pc/dont-starve-together?ftag=MCD-06-10aaa1f
+36,Metacritic,87,2015-02-17,https://www.metacritic.com/game/pc/dying-light-the-following---enhanced-edition?ftag=MCD-06-10aaa1f
+37,Metacritic,88,2018-08-08,https://www.metacritic.com/game/pc/monster-hunter-world?ftag=MCD-06-10aaa1f
+37,IGN,95,2018-08-25,
+37,PC Gamer,86,2018-08-31,
+38,Metacritic,95,2011-05-02,https://www.metacritic.com/game/pc/portal-2?ftag=MCD-06-10aaa1f
+40,Metacritic,87,2017-03-17,https://www.metacritic.com/game/pc/hollow-knight?ftag=MCD-06-10aaa1f
+40,Game Informer,90,2017-02-28,
+40,Destructoid,100,2017-03-22,
+40,PC Gamer,92,2017-03-22,
+42,Metacritic,89,2016-04-21,https://www.metacritic.com/game/pc/dark-souls-iii?ftag=MCD-06-10aaa1f
+42,IGN,95,2016-04-19,
+42,Game Informer,92,2016-04-26,
+47,Metacritic,85,2020-06-09,https://www.metacritic.com/game/pc/deep-rock-galactic?ftag=MCD-06-10aaa1f
+50,Metacritic,84,2015-11-24,https://www.metacritic.com/game/pc/fallout-4?ftag=MCD-06-10aaa1f
+55,Metacritic,74,2016-11-11,https://www.metacritic.com/game/pc/the-elder-scrolls-v-skyrim-special-edition?ftag=MCD-06-10aaa1f
+56,Metacritic,88,2019-03-31,https://www.metacritic.com/game/pc/sekiro-shadows-die-twice?ftag=MCD-06-10aaa1f
+57,Metacritic,83,2016-06-13,https://www.metacritic.com/game/pc/hearts-of-iron-iv?ftag=MCD-06-10aaa1f
+57,IGN,90,2016-07-06,
+57,PC Gamer,88,2016-06-22,
+57,Polygon,80,2016-06-30,
+58,Metacritic,87,2018-02-09,https://www.metacritic.com/game/pc/subnautica?ftag=MCD-06-10aaa1f
+59,Metacritic,88,2016-10-23,https://www.metacritic.com/game/pc/sid-meiers-civilization-vi?ftag=MCD-06-10aaa1f
+60,Metacritic,94,2011-12-03,https://www.metacritic.com/game/pc/the-elder-scrolls-v-skyrim?ftag=MCD-06-10aaa1f
+60,Eurogamer,100,2011-11-24,
+61,Metacritic,83,2018-06-02,https://www.metacritic.com/game/pc/paladins?ftag=MCD-06-10aaa1f
+62,Metacritic,61,2016-08-25,https://www.metacritic.com/game/pc/no-mans-sky?ftag=MCD-06-10aaa1f
+62,GameSpot,90,2016-08-29,
+62,The Guardian,100,2016-08-19,
+63,Metacritic,85,2020-08-22,https://www.metacritic.com/game/pc/risk-of-rain-2?ftag=MCD-06-10aaa1f
+64,Metacritic,83,2023-02-16,https://www.metacritic.com/game/pc/hogwarts-legacy?ftag=MCD-06-10aaa1f
+66,Metacritic,93,2020-09-21,https://www.metacritic.com/game/pc/hades?ftag=MCD-06-10aaa1f
+66,IGN,90,2020-09-25,
+66,TheSixthAxis,100,2020-10-02,
+66,Destructoid,90,2020-10-03,
+67,Metacritic,89,2012-09-19,https://www.metacritic.com/game/pc/borderlands-2?ftag=MCD-06-10aaa1f
+67,IGN,90,2012-10-12,
+67,GameSpy,90,2012-10-13,
+67,PC Gamer,90,2012-10-09,
+68,Metacritic,92,2015-09-18,https://www.metacritic.com/game/pc/undertale?ftag=MCD-06-10aaa1f
+68,Destructoid,100,2015-09-15,
+68,PC Invasion,100,2015-10-12,
+68,The Jimquisition,100,2015-10-14,
+69,Metacritic,85,2015-03-31,https://www.metacritic.com/game/pc/cities-skylines?ftag=MCD-06-10aaa1f
+69,The Escapist,100,2015-04-08,
+69,Game Informer,88,2015-03-13,
+69,Destructoid,90,2015-04-04,
+70,Metacritic,74,2013-09-25,http://www.metacritic.com/game/pc/arma-iii?ftag=MCD-06-10aaa1f
+70,PC Gamer,84,2013-09-16,
+70,GameSpot,80,2013-09-15,
+71,Metacritic,86,2022-11-08,https://www.metacritic.com/game/pc/vampire-survivors?ftag=MCD-06-10aaa1f
+72,Metacritic,86,2020-07-04,https://www.metacritic.com/game/pc/titanfall-2?ftag=MCD-06-10aaa1f
+72,Giant Bomb,100,2020-07-06,
+72,Game Informer,95,2020-07-15,
+73,Metacritic,88,2000-11-26,https://www.metacritic.com/game/pc/counter-strike?ftag=MCD-06-10aaa1f
+74,Metacritic,96,2004-12-01,https://www.metacritic.com/game/pc/half-life-2?ftag=MCD-06-10aaa1f
+75,Metacritic,86,2013-03-12,https://www.metacritic.com/game/pc/tomb-raider?ftag=MCD-06-10aaa1f
+76,Metacritic,77,2022-11-18,https://www.metacritic.com/game/pc/mount-blade-ii-bannerlord?ftag=MCD-06-10aaa1f
+77,IGN,80,2024-12-14,
+77,Game Rant,90,2024-12-18,
+78,IGN,80,2021-08-29,
+78,PC Invasion,80,2021-09-04,
+78,Screen Rant,80,2021-08-17,
+79,Metacritic,91,2024-09-12,https://www.metacritic.com/game/pc/satisfactory?ftag=MCD-06-10aaa1f
+82,Metacritic,84,2010-11-01,https://www.metacritic.com/game/pc/fallout-new-vegas?ftag=MCD-06-10aaa1f
+84,Metacritic,86,2013-11-09,https://www.metacritic.com/game/pc/path-of-exile?ftag=MCD-06-10aaa1f
+85,Metacritic,90,2020-09-05,https://www.metacritic.com/game/pc/factorio?ftag=MCD-06-10aaa1f
+86,Metacritic,89,2021-03-27,https://www.metacritic.com/game/pc/it-takes-two?ftag=MCD-06-10aaa1f
+86,Game Informer,92,2021-04-19,
+86,GamesRadar+,100,2021-04-21,
+86,TheGamer,90,2021-04-22,
+87,Metacritic,87,2018-11-12,https://www.metacritic.com/game/pc/rimworld?ftag=MCD-06-10aaa1f
+89,Metacritic,70,2016-08-13,https://www.metacritic.com/game/pc/human-fall-flat?ftag=MCD-06-10aaa1f
+92,Metacritic,85,2016-05-23,https://www.metacritic.com/game/pc/doom?ftag=MCD-06-10aaa1f
+95,Metacritic,90,2010-10-12,https://www.metacritic.com/game/pc/sid-meiers-civilization-v?ftag=MCD-06-10aaa1f
+96,Metacritic,88,2020-04-09,https://www.metacritic.com/game/pc/doom-eternal?ftag=MCD-06-10aaa1f
+97,Metacritic,93,2017-09-16,https://www.metacritic.com/game/pc/divinity-original-sin-ii?ftag=MCD-06-10aaa1f
+97,GameSpot,100,2017-09-26,
+97,IGN,96,2017-09-23,
+97,Game Informer,98,2017-10-03,
+99,Metacritic,73,2015-11-08,https://www.metacritic.com/game/pc/call-of-duty-black-ops-iii?ftag=MCD-06-10aaa1f
+100,Metacritic,81,2019-09-18,https://www.metacritic.com/game/pc/hunt-showdown?ftag=MCD-06-10aaa1f
+101,Metacritic,88,2017-10-18,https://www.metacritic.com/game/pc/cuphead?ftag=MCD-06-10aaa1f
+103,Metacritic,89,2019-01-23,https://www.metacritic.com/game/pc/slay-the-spire?ftag=MCD-06-10aaa1f
+104,Metacritic,91,2023-04-07,https://www.metacritic.com/game/pc/resident-evil-4?ftag=MCD-06-10aaa1f
+106,Metacritic,88,2004-11-02,https://www.metacritic.com/game/pc/counter-strike-source?ftag=MCD-06-10aaa1f
+108,Metacritic,90,2007-10-30,https://www.metacritic.com/game/pc/portal?ftag=MCD-06-10aaa1f
+109,Metacritic,76,2016-02-10,https://www.metacritic.com/game/pc/american-truck-simulator?ftag=MCD-06-10aaa1f
+109,PC Gamer,80,2016-03-01,
+109,Destructoid,85,2016-02-10,
+109,Forbes,85,2016-02-12,
+110,Metacritic,89,2019-01-27,https://www.metacritic.com/game/pc/resident-evil-2?ftag=MCD-06-10aaa1f
+111,IGN,90,2020-06-30,
+111,Game Revolution,90,2020-07-03,
+113,Metacritic,89,2018-08-18,https://www.metacritic.com/game/pc/dead-cells?ftag=MCD-06-10aaa1f
+113,Polygon,90,2018-08-15,
+114,Polygon,85,2015-02-24,
+114,GamesTM,90,2015-02-16,
+114,Blogcritics,100,2015-02-25,
+115,Metacritic,78,2010-04-05,https://www.metacritic.com/game/pc/mount-blade-warband?ftag=MCD-06-10aaa1f
+116,Metacritic,80,2020-06-25,https://www.metacritic.com/game/pc/detroit-become-human?ftag=MCD-06-10aaa1f
+117,Metacritic,78,2016-06-01,https://www.metacritic.com/game/pc/stellaris?ftag=MCD-06-10aaa1f
+117,PCGamesN,90,2016-05-09,
+119,Game Informer,95,2022-02-15,
+119,PC Gamer,84,2022-02-25,
+119,TechRadar,80,2022-03-05,
+120,Metacritic,84,2019-11-27,https://www.metacritic.com/game/pc/age-of-empires-ii-definitive-edition?ftag=MCD-06-10aaa1f
+122,Metacritic,82,2022-07-21,https://www.metacritic.com/game/pc/stray?ftag=MCD-06-10aaa1f
+122,The Guardian,100,2022-08-15,
+122,GameSpot,90,2022-08-13,
+123,Metacritic,81,2016-08-21,https://www.metacritic.com/game/pc/starbound?ftag=MCD-06-10aaa1f
+123,IGN,91,2016-08-10,
+123,Game Informer,85,2016-07-22,
+123,PC Gamer,84,2016-07-25,
+124,Metacritic,93,2022-01-29,https://www.metacritic.com/game/pc/god-of-war?ftag=MCD-06-10aaa1f
+125,Metacritic,90,2024-03-11,https://www.metacritic.com/game/pc/balatro?ftag=MCD-06-10aaa1f
+127,Metacritic,90,2020-04-01,https://www.metacritic.com/game/pc/grand-theft-auto-iv?ftag=MCD-06-10aaa1f
+129,Metacritic,96,1998-12-14,https://www.metacritic.com/game/pc/half-life?ftag=MCD-06-10aaa1f
+130,Metacritic,81,2019-11-30,https://www.metacritic.com/game/pc/star-wars-jedi-fallen-order?ftag=MCD-06-10aaa1f
+130,IGN,90,2019-12-14,
+132,Metacritic,89,2019-04-03,https://www.metacritic.com/game/pc/devil-may-cry-5?ftag=MCD-06-10aaa1f
+133,Metacritic,85,2014-12-28,https://www.metacritic.com/game/pc/assetto-corsa?ftag=MCD-06-10aaa1f
+137,Metacritic,84,2016-01-24,https://www.metacritic.com/game/pc/darkest-dungeon?ftag=MCD-06-10aaa1f
+138,Metacritic,87,2009-05-15,https://www.metacritic.com/game/pc/plants-vs-zombies?ftag=MCD-06-10aaa1f
+139,Metacritic,76,2018-02-18,https://www.metacritic.com/game/pc/kingdom-come-deliverance?ftag=MCD-06-10aaa1f
+139,PC Gamer,84,2018-02-21,
+139,GameSpot,80,2018-03-12,
+139,IGN,80,2018-02-26,
+140,Metacritic,81,2017-08-27,https://www.metacritic.com/game/pc/slime-rancher?ftag=MCD-06-10aaa1f
+140,CGMagazine,100,2017-08-30,
+140,Game Informer,85,2017-08-30,
+141,Metacritic,82,2024-09-23,https://www.metacritic.com/game/pc/warhammer-40000-space-marine-ii?ftag=MCD-06-10aaa1f
+141,GamesRadar+,80,2024-09-12,
+141,TheSixthAxis,90,2024-09-28,
+143,Metacritic,88,2020-03-16,https://www.metacritic.com/game/pc/ori-and-the-will-of-the-wisps?ftag=MCD-06-10aaa1f
+144,Metacritic,94,2013-03-26,https://www.metacritic.com/game/pc/bioshock-infinite?ftag=MCD-06-10aaa1f
+145,Metacritic,86,2016-02-21,https://www.metacritic.com/game/pc/rise-of-the-tomb-raider?ftag=MCD-06-10aaa1f
+146,Metacritic,85,2021-11-10,https://www.metacritic.com/game/pc/inscryption?ftag=MCD-06-10aaa1f
+148,Metacritic,80,2017-06-20,https://www.metacritic.com/game/pc/the-elder-scrolls-online-tamriel-unlimited?ftag=MCD-06-10aaa1f
+149,Metacritic,90,2023-07-18,https://www.metacritic.com/game/pc/dave-the-diver?ftag=MCD-06-10aaa1f
+149,IGN,90,2023-07-23,
+149,PC Gamer,91,2023-07-07,
+149,EuroGamer Germany,100,2023-07-24,
+150,Metacritic,81,2020-03-28,https://www.metacritic.com/game/pc/borderlands-3?ftag=MCD-06-10aaa1f
+151,Metacritic,85,2019-08-28,https://www.metacritic.com/game/pc/oxygen-not-included?ftag=MCD-06-10aaa1f
+155,Metacritic,84,2017-03-23,https://www.metacritic.com/game/pc/nier-automata?ftag=MCD-06-10aaa1f
+155,GameSpot,90,2017-04-08,
+155,GamesRadar+,90,2017-04-04,
+156,Metacritic,84,2020-03-06,https://www.metacritic.com/game/pc/black-mesa?ftag=MCD-06-10aaa1f
+156,Destructoid,80,2020-03-30,
+157,Metacritic,80,2013-09-20,https://www.metacritic.com/game/pc/outlast?ftag=MCD-06-10aaa1f
+157,Bloody Disgusting,95,2013-09-19,
+157,Joystiq,90,2013-09-15,
+158,Metacritic,88,2015-05-03,https://www.metacritic.com/game/pc/kerbal-space-program?ftag=MCD-06-10aaa1f
+162,Metacritic,84,2018-06-02,https://www.metacritic.com/game/pc/dark-souls-remastered?ftag=MCD-06-10aaa1f
+165,Metacritic,88,2018-02-11,https://www.metacritic.com/game/pc/celeste?ftag=MCD-06-10aaa1f
+165,IGN,100,2018-02-14,
+165,Destructoid,100,2018-02-12,
+166,SCORE,90,2019-03-17,
+167,Metacritic,87,2013-08-19,https://www.metacritic.com/game/pc/europa-universalis-iv?ftag=MCD-06-10aaa1f
+169,Metacritic,87,2017-10-03,https://www.metacritic.com/game/pc/total-war-warhammer-ii?ftag=MCD-06-10aaa1f
+169,PC Gamer,92,2017-10-21,
+171,Metacritic,74,2014-01-30,https://www.metacritic.com/game/pc/insurgency?ftag=MCD-06-10aaa1f
+172,Metacritic,84,2018-05-24,https://www.metacritic.com/game/pc/frostpunk?ftag=MCD-06-10aaa1f
+173,Metacritic,91,2020-09-07,https://www.metacritic.com/game/pc/crusader-kings-iii?ftag=MCD-06-10aaa1f
+173,IGN,100,2020-09-11,
+174,Metacritic,83,2021-05-27,https://www.metacritic.com/game/pc/resident-evil-village?ftag=MCD-06-10aaa1f
+174,Game Informer,92,2021-05-25,
+174,We Got This Covered,90,2021-06-04,
+174,GameSpot,90,2021-06-03,
+175,Metacritic,70,2018-03-23,https://www.metacritic.com/game/pc/h1z1?ftag=MCD-06-10aaa1f
+175,Game Informer,80,2018-03-26,
+175,IGN,70,2018-03-11,
+176,Metacritic,82,2018-04-06,https://www.metacritic.com/game/pc/warhammer-vermintide-2?ftag=MCD-06-10aaa1f
+176,PC Gamer,80,2018-04-06,
+177,Metacritic,79,2021-07-30,https://www.metacritic.com/game/pc/hell-let-loose?ftag=MCD-06-10aaa1f
+177,PCGamesN,90,2021-08-03,
+177,NME,80,2021-08-02,
+178,Metacritic,81,2017-11-22,https://www.metacritic.com/game/pc/world-of-warships?ftag=MCD-06-10aaa1f
+178,IGN,83,2017-11-17,
+178,PC Gamer,80,2017-12-13,
+178,GameSpot,80,2017-12-07,
+179,Metacritic,59,2012-12-01,https://www.metacritic.com/game/pc/postal-2-share-the-pain?ftag=MCD-06-10aaa1f
+180,Metacritic,72,2020-06-17,https://www.metacritic.com/game/pc/need-for-speed-heat?ftag=MCD-06-10aaa1f
+180,IGN,80,2020-06-27,
+181,Metacritic,75,2016-12-07,https://www.metacritic.com/game/pc/killing-floor-2?ftag=MCD-06-10aaa1f
+183,Metacritic,85,2020-02-25,https://www.metacritic.com/game/pc/metro-exodus-complete-edition?ftag=MCD-06-10aaa1f
+186,Metacritic,78,2019-01-10,https://www.metacritic.com/game/pc/insurgency-sandstorm?ftag=MCD-06-10aaa1f
+186,PC Gamer,85,2018-12-20,
+186,IGN,88,2018-12-18,
+189,Metacritic,91,2025-04-28,https://www.metacritic.com/game/pc/clair-obscur-expedition-33?ftag=MCD-06-10aaa1f
+191,Metacritic,79,2013-04-30,https://www.metacritic.com/game/pc/dont-starve?ftag=MCD-06-10aaa1f
+192,Metacritic,80,2022-04-26,https://www.metacritic.com/game/pc/teardown?ftag=MCD-06-10aaa1f
+194,Metacritic,81,2017-05-05,https://www.metacritic.com/game/pc/little-nightmares?ftag=MCD-06-10aaa1f
+194,PC Gamer,78,2017-05-10,
+194,Polygon,85,2017-05-15,
+195,Metacritic,76,2017-02-20,https://www.metacritic.com/game/pc/for-honor?ftag=MCD-06-10aaa1f
+196,Metacritic,97,2019-10-26,https://www.metacritic.com/game/pc/disco-elysium-the-final-cut?ftag=MCD-06-10aaa1f
+196,GameSpot,100,2019-10-26,
+196,IGN,100,2019-10-18,
+196,PC Gamer,92,2019-10-28,
+197,Metacritic,85,2012-11-11,https://www.metacritic.com/game/pc/hotline-miami?ftag=MCD-06-10aaa1f
+197,Eurogamer,100,2012-11-07,
+197,Giant Bomb,100,2012-11-09,
+198,Metacritic,74,2015-12-16,https://www.metacritic.com/game/pc/just-cause-3?ftag=MCD-06-10aaa1f
+200,Metacritic,88,2012-12-29,https://www.metacritic.com/game/pc/far-cry-3?ftag=MCD-06-10aaa1f
+200,IGN,90,2012-12-10,
+200,Game Informer,90,2012-12-25,
+200,PC Gamer,89,2013-01-02,
+200,The Escapist,90,2012-12-19,
+200,GameSpy,90,2012-12-29,
+200,Polygon,90,2012-12-30,
+203,Metacritic,95,2022-11-04,https://www.metacritic.com/game/pc/persona-5-royal?ftag=MCD-06-10aaa1f
+204,Metacritic,82,2022-08-26,https://www.metacritic.com/game/pc/cult-of-the-lamb?ftag=MCD-06-10aaa1f
+204,TheGamer,100,2022-09-05,
+204,GamingTrend,90,2022-08-16,
+204,GameSpot,90,2022-09-04,
+205,Metacritic,79,2015-04-02,https://www.metacritic.com/game/pc/dark-souls-ii-scholar-of-the-first-sin?ftag=MCD-06-10aaa1f
+205,IGN,90,2015-04-10,
+205,GameStar,87,2015-04-08,
+208,Metacritic,68,2013-05-08,https://www.metacritic.com/game/pc/age-of-empires-ii-hd-edition?ftag=MCD-06-10aaa1f
+209,Metacritic,88,2025-02-22,https://www.metacritic.com/game/pc/kingdom-come-deliverance-ii?ftag=MCD-06-10aaa1f
+209,IGN,90,2025-02-19,
+209,GameStar,90,2025-03-03,
+209,PCGamesN,90,2025-02-07,
+211,Metacritic,93,2020-04-08,https://www.metacritic.com/game/pc/half-life-alyx?ftag=MCD-06-10aaa1f
+214,Metacritic,83,2014-11-30,https://www.metacritic.com/game/pc/this-war-of-mine?ftag=MCD-06-10aaa1f
+215,Metacritic,83,2015-09-25,https://www.metacritic.com/game/pc/smite?ftag=MCD-06-10aaa1f
+215,PCGamesN,85,2015-09-29,
+215,Game Informer,85,2015-09-16,
+215,GameSpot,90,2015-09-12,
+217,Metacritic,75,2018-12-20,https://www.metacritic.com/game/pc/kenshi?ftag=MCD-06-10aaa1f
+218,Metacritic,82,2019-05-20,https://www.metacritic.com/game/pc/mortal-kombat-11?ftag=MCD-06-10aaa1f
+219,Metacritic,83,2016-02-28,https://www.metacritic.com/game/pc/grim-dawn?ftag=MCD-06-10aaa1f
+221,Metacritic,83,2017-02-15,https://www.metacritic.com/game/pc/resident-evil-7-biohazard?ftag=MCD-06-10aaa1f
+221,Destructoid,100,2017-02-04,
+223,Metacritic,86,2022-02-04,https://www.metacritic.com/game/pc/monster-hunter-rise?ftag=MCD-06-10aaa1f
+223,PC Gamer,90,2022-01-31,
+225,Metacritic,91,2015-09-14,https://www.metacritic.com/game/pc/metal-gear-solid-v-the-phantom-pain?ftag=MCD-06-10aaa1f
+227,Metacritic,81,2019-05-09,https://www.metacritic.com/game/pc/mordhau?ftag=MCD-06-10aaa1f
+228,Metacritic,67,2018-05-30,https://www.metacritic.com/game/pc/house-flipper?ftag=MCD-06-10aaa1f
+230,Metacritic,80,2024-03-01,https://www.metacritic.com/game/pc/last-epoch?ftag=MCD-06-10aaa1f
+232,Metacritic,86,2022-03-17,https://www.metacritic.com/game/pc/total-war-warhammer-iii?ftag=MCD-06-10aaa1f
+232,IGN,90,2022-02-27,
+232,PCGamesN,90,2022-02-27,
+233,Metacritic,80,2013-07-18,https://www.metacritic.com/game/pc/company-of-heroes-2?ftag=MCD-06-10aaa1f
+233,Destructoid,100,2013-07-01,
+233,GameStar,90,2013-07-20,
+236,Metacritic,88,2016-02-23,https://www.metacritic.com/game/pc/xcom-2?ftag=MCD-06-10aaa1f
+238,GamingRespawn,90,2018-06-04,
+238,GameStar,82,2018-05-13,
+242,Metacritic,81,2016-02-25,https://www.metacritic.com/game/pc/firewatch?ftag=MCD-06-10aaa1f
+243,Metacritic,84,2016-04-13,https://www.metacritic.com/game/pc/enter-the-gungeon?ftag=MCD-06-10aaa1f
+243,Destructoid,95,2016-04-05,
+243,IGN,85,2016-05-02,
+243,EGM Now,90,2016-04-11,
+244,Metacritic,85,2020-07-18,https://www.metacritic.com/game/pc/outer-wilds?ftag=MCD-06-10aaa1f
+244,PC Gamer,89,2020-06-26,
+244,Destructoid,100,2020-07-03,
+244,Slant Magazine,100,2020-07-01,
+246,Metacritic,91,2012-11-06,https://www.metacritic.com/game/pc/dishonored?ftag=MCD-06-10aaa1f
+246,IGN,92,2012-10-27,
+246,Destructoid,90,2012-10-20,
+248,Metacritic,84,2018-12-22,https://www.metacritic.com/game/pc/gris?ftag=MCD-06-10aaa1f
+248,GameSpot,90,2019-01-05,
+248,Destructoid,100,2018-12-24,
+249,IGN,80,2022-12-22,
+250,Metacritic,81,2019-11-13,https://www.metacritic.com/game/pc/planet-zoo?ftag=MCD-06-10aaa1f

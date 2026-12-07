@@ -1,0 +1,251 @@
+game_id,title,release_year,age_rating,publisher_id
+1,Counter-Strike 2,2012,0,383
+2,Dota 2,2013,0,383
+3,Grand Theft Auto V Legacy,2015,17,629
+4,PUBG: BATTLEGROUNDS,2017,13,240
+5,Terraria,2011,0,632
+6,Tom Clancy's Rainbow Six® Siege X,2015,17,633
+7,Garry's Mod,2006,0,383
+8,Black Myth: Wukong,2024,13,636
+9,Rust,2018,0,635
+10,Team Fortress 2,2007,0,383
+11,ELDEN RING,2022,16,201
+12,Left 4 Dead 2,2009,0,383
+13,Wallpaper Engine,2018,0,637
+14,Stardew Valley,2016,0,638
+15,Euro Truck Simulator 2,2012,0,639
+16,The Witcher 3: Wild Hunt,2015,17,22
+17,HELLDIVERS™ 2,2024,17,640
+18,Baldur's Gate 3,2023,17,642
+19,Phasmophobia,2020,0,643
+20,Cyberpunk 2077,2020,17,22
+21,Red Dead Redemption 2,2019,17,629
+22,Apex Legends™,2020,0,87
+23,Among Us,2018,0,645
+24,Dead by Daylight,2016,17,646
+25,ARK: Survival Evolved,2017,0,647
+26,The Forest,2018,0,651
+27,PAYDAY 2,2013,18,652
+28,Warframe,2013,17,33
+29,Rocket League®,2015,0,654
+30,Unturned,2017,0,655
+31,Destiny 2,2019,0,620
+32,War Thunder,2013,0,656
+33,Don't Starve Together,2016,0,658
+34,Lethal Company,2023,0,659
+35,Valheim,2021,0,660
+36,Dying Light,2015,17,662
+37,Monster Hunter: World,2018,0,13
+38,Portal 2,2011,0,383
+39,Call of Duty®,2022,17,663
+40,Hollow Knight,2017,0,672
+41,Geometry Dash,2014,0,673
+42,DARK SOULS™ III,2016,17,201
+43,Palworld,2024,0,674
+44,Project Zomboid,2013,0,675
+45,Bloons TD 6,2018,0,676
+46,The Binding of Isaac: Rebirth,2014,0,677
+47,Deep Rock Galactic,2020,0,660
+48,DayZ,2018,17,177
+49,7 Days to Die,2024,0,680
+50,Fallout 4,2015,17,79
+51,Raft,2022,0,682
+52,Sea of Thieves: 2025 Edition,2020,0,98
+53,Brawlhalla,2017,0,633
+54,BeamNG.drive,2015,0,685
+55,The Elder Scrolls V: Skyrim Special Edition,2016,17,79
+56,Sekiro™: Shadows Die Twice - GOTY Edition,2019,17,686
+57,Hearts of Iron IV,2016,0,161
+58,Subnautica,2018,0,239
+59,Sid Meier’s Civilization® VI,2016,0,178
+60,The Elder Scrolls V: Skyrim,2011,17,79
+61,Paladins®,2018,0,485
+62,No Man's Sky,2016,0,691
+63,Risk of Rain 2,2020,0,692
+64,Hogwarts Legacy,2023,0,77
+65,People Playground,2019,0,694
+66,Hades,2020,0,696
+67,Borderlands 2,2012,17,178
+68,Undertale,2015,0,698
+69,Cities: Skylines,2015,0,161
+70,Arma 3,2013,17,177
+71,Vampire Survivors,2022,0,700
+72,Titanfall® 2,2020,0,87
+73,Counter-Strike,2000,0,383
+74,Half-Life 2,2004,0,383
+75,Tomb Raider Game of the Year,2013,17,565
+76,Mount & Blade II: Bannerlord,2022,0,704
+77,Marvel Rivals,2024,0,66
+78,NARAKA: BLADEPOINT,2021,0,705
+79,Satisfactory,2024,0,660
+80,Halo: The Master Chief Collection,2019,18,98
+81,Sons Of The Forest,2024,0,709
+82,Fallout: New Vegas,2010,16,79
+83,Ready or Not,2023,0,710
+84,Path of Exile,2013,0,409
+85,Factorio,2020,0,711
+86,It Takes Two,2021,0,87
+87,RimWorld,2018,0,713
+88,Doki Doki Literature Club!,2017,0,714
+89,Human Fall Flat,2016,0,715
+90,Schedule I,2025,0,717
+91,Forza Horizon 5,2021,0,98
+92,DOOM,2016,17,79
+93,New World: Aeternum,2021,0,719
+94,SCP: Secret Laboratory,2017,0,720
+95,Sid Meier's Civilization® V,2010,0,178
+96,DOOM Eternal,2020,17,79
+97,Divinity: Original Sin 2 - Definitive Edition,2017,0,642
+98,VRChat,2017,0,721
+99,Call of Duty®: Black Ops III,2015,17,663
+100,Hunt: Showdown 1896,2019,17,722
+101,Cuphead,2017,0,723
+102,R.E.P.O.,2025,0,724
+103,Slay the Spire,2019,0,725
+104,Resident Evil 4,2023,0,13
+105,Battlefield™ V,2020,17,87
+106,Counter-Strike: Source,2004,0,383
+107,Squad,2020,0,726
+108,Portal,2007,0,383
+109,American Truck Simulator,2016,0,639
+110,Resident Evil 2,2019,17,13
+111,Battlefield™ 1,2020,17,87
+112,ULTRAKILL,2020,0,727
+113,Dead Cells,2018,0,729
+114,Life is Strange - Episode 1,2015,17,82
+115,Mount & Blade: Warband,2010,0,704
+116,Detroit: Become Human,2020,17,65
+117,Stellaris,2016,0,161
+118,theHunter: Call of the Wild™,2017,0,732
+119,Dying Light 2 Stay Human: Reloaded Edition,2022,18,662
+120,Age of Empires II: Definitive Edition,2019,0,98
+121,Assassin's Creed® Odyssey,2018,17,633
+122,Stray,2022,0,744
+123,Starbound,2016,0,746
+124,God of War,2022,17,640
+125,Balatro,2024,0,748
+126,The Sims™ 4,2020,0,87
+127,Grand Theft Auto IV: The Complete Edition,2020,17,629
+128,Lost Ark,2022,17,750
+129,Half-Life,1998,0,383
+130,STAR WARS Jedi: Fallen Order™,2019,0,87
+131,Far Cry® 5,2018,17,633
+132,Devil May Cry 5,2019,17,13
+133,Assetto Corsa,2014,0,754
+134,Crab Game,2021,0,755
+135,Battlefield™ 2042,2021,17,87
+136,Content Warning,2024,0,756
+137,Darkest Dungeon®,2016,0,762
+138,Plants vs. Zombies GOTY Edition,2009,0,763
+139,Kingdom Come: Deliverance,2018,17,431
+140,Slime Rancher,2017,0,764
+141,"Warhammer 40,000: Space Marine 2",2024,17,765
+142,Totally Accurate Battle Simulator,2021,0,756
+143,Ori and the Will of the Wisps,2020,0,98
+144,BioShock Infinite,2013,17,178
+145,Rise of the Tomb Raider™,2016,17,565
+146,Inscryption,2021,0,198
+147,Monster Hunter Wilds,2025,0,13
+148,The Elder Scrolls® Online,2017,17,79
+149,DAVE THE DIVER,2023,0,505
+150,Borderlands 3,2020,17,178
+151,Oxygen Not Included,2019,0,658
+152,Batman™: Arkham Knight,2015,17,769
+153,Halo Infinite,2021,0,98
+154,Helltaker,2020,0,770
+155,NieR:Automata™,2017,0,82
+156,Black Mesa,2020,0,772
+157,Outlast,2013,0,773
+158,Kerbal Space Program,2015,0,774
+159,鬼谷八荒 Tale of Immortal,2023,0,776
+160,Castle Crashers®,2012,0,777
+161,BattleBit Remastered,2023,0,778
+162,DARK SOULS™: REMASTERED,2018,17,201
+163,ASTRONEER,2019,0,782
+164,Path of Exile 2,2024,0,409
+165,Celeste,2018,0,783
+166,Space Engineers,2019,0,785
+167,Europa Universalis IV,2013,0,161
+168,World of Tanks Blitz,2016,0,786
+169,Total War: WARHAMMER II,2017,0,787
+170,Stick Fight: The Game,2017,0,756
+171,Insurgency,2014,0,789
+172,Frostpunk,2018,17,790
+173,Crusader Kings III,2020,0,161
+174,Resident Evil Village,2021,0,13
+175,Z1 Battle Royale,2018,0,566
+176,Warhammer: Vermintide 2,2018,0,791
+177,Hell Let Loose,2021,0,792
+178,World of Warships,2017,0,786
+179,POSTAL 2,2012,18,794
+180,Need for Speed™ Heat,2020,0,87
+181,Killing Floor 2,2016,17,796
+182,Horizon Zero Dawn™ Complete Edition,2020,12,640
+183,Metro Exodus,2020,0,63
+184,MiSide,2024,0,798
+185,Stumble Guys,2021,0,800
+186,Insurgency: Sandstorm,2018,17,765
+187,Marvel’s Spider-Man Remastered,2022,0,640
+188,Muse Dash,2019,0,801
+189,Clair Obscur: Expedition 33,2025,17,803
+190,V Rising,2024,0,805
+191,Don't Starve,2013,0,658
+192,Teardown,2022,0,806
+193,Scrap Mechanic,2016,0,682
+194,Little Nightmares,2017,0,28
+195,FOR HONOR™,2017,17,633
+196,Disco Elysium - The Final Cut,2019,0,808
+197,Hotline Miami,2012,17,198
+198,Just Cause™ 3,2015,17,82
+199,Splitgate,2019,0,810
+200,Far Cry 3,2012,17,633
+201,The Long Dark,2017,0,812
+202,Metro 2033 Redux,2014,0,63
+203,Persona 5 Royal,2022,17,787
+204,Cult of the Lamb,2022,0,198
+205,DARK SOULS™ II: Scholar of the First Sin,2015,13,28
+206,Assassin's Creed® Origins,2017,17,633
+207,FIFA 22,2021,0,87
+208,Age of Empires II (Retired),2013,0,98
+209,Kingdom Come: Deliverance II,2025,18,63
+210,Days Gone,2021,17,640
+211,Half-Life: Alyx,2020,0,383
+212,Middle-earth™: Shadow of War™,2017,17,769
+213,Brotato,2023,0,820
+214,This War of Mine,2014,0,790
+215,SMITE®,2015,0,485
+216,Starfield,2023,17,79
+217,Kenshi,2018,0,822
+218,Mortal Kombat 11,2019,18,77
+219,Grim Dawn,2016,0,824
+220,Escape the Backrooms,2025,0,825
+221,Resident Evil 7 Biohazard,2017,17,13
+222,Gunfire Reborn,2021,0,828
+223,MONSTER HUNTER RISE,2022,0,13
+224,Buckshot Roulette,2024,0,829
+225,METAL GEAR SOLID V: THE PHANTOM PAIN,2015,18,6
+226,S.T.A.L.K.E.R. 2: Heart of Chornobyl,2024,0,831
+227,MORDHAU,2019,0,833
+228,House Flipper,2018,0,834
+229,Fallout 76,2020,17,79
+230,Last Epoch,2024,0,836
+231,Subnautica: Below Zero,2021,0,239
+232,Total War: WARHAMMER III,2022,0,787
+233,Company of Heroes 2,2013,17,838
+234,My Summer Car,2025,0,839
+235,EA SPORTS™ FIFA 23,2022,0,87
+236,XCOM® 2,2016,0,178
+237,Soundpad,2017,0,842
+238,Conan Exiles,2018,0,172
+239,Poppy Playtime,2021,0,290
+240,SCUM,2025,0,843
+241,Dyson Sphere Program,2021,0,844
+242,Firewatch,2016,0,846
+243,Enter the Gungeon,2016,0,198
+244,Outer Wilds,2020,0,744
+245,NARUTO SHIPPUDEN: Ultimate Ninja STORM 4,2016,0,28
+246,Dishonored,2012,17,79
+247,Mirror,2018,0,850
+248,GRIS,2018,0,198
+249,"Warhammer 40,000: Darktide",2022,0,791
+250,Planet Zoo,2019,0,853
