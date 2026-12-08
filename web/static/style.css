@@ -101,7 +101,8 @@ th { background: #f0f0f0; white-space: nowrap; }
 .kv { margin-top: 0; }
 .kv td:first-child { width: 130px; background: #f6f6f6; font-weight: bold; }
 
-.list th a { color: #333; text-decoration: none; }
+.list th a { display: block; margin: -5px -8px; padding: 5px 8px; color: #333; text-decoration: none; }
+.list th a:hover { background: #e4e4e4; }
 .pager { display: flex; justify-content: space-between; margin-top: 12px; }
 .pager a { margin: 0 4px; }
 .list .nowrap { white-space: nowrap; }

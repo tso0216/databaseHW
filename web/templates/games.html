@@ -22,11 +22,10 @@
     </select>
   </div>
   <div class="group">
-    <label class="name" for="platform">Platform</label>
-    <select name="platform" id="platform">
-      <option value="">All</option>
-      {% for p in all_platforms %}<option value="{{ p.name }}" {{ 'selected' if p.name == f.platform }}>{{ p.name | platforms }}</option>{% endfor %}
-    </select>
+    <span class="name">Platform</span>
+    {% for p in all_platforms %}
+    <label class="check"><input type="checkbox" name="platform" value="{{ p.name }}" {{ 'checked' if p.name in f.platforms }}> {{ p.name | platforms }}</label>
+    {% endfor %}
   </div>
   <div class="group">
     <label class="name" for="ram">My RAM</label>
