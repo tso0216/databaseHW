@@ -1,6 +1,26 @@
-DROP TABLE IF EXISTS unlocks, owns, wishlist, friend, available_on, reviews, works_on,
-    employment, develops, acquires, achievement, game_genre, game, player, platform,
-    media, developer, company CASCADE;
+PRAGMA foreign_keys = OFF;
+
+DROP VIEW IF EXISTS game_info;
+DROP TABLE IF EXISTS unlocks;
+DROP TABLE IF EXISTS owns;
+DROP TABLE IF EXISTS wishlist;
+DROP TABLE IF EXISTS friend;
+DROP TABLE IF EXISTS available_on;
+DROP TABLE IF EXISTS reviews;
+DROP TABLE IF EXISTS works_on;
+DROP TABLE IF EXISTS employment;
+DROP TABLE IF EXISTS develops;
+DROP TABLE IF EXISTS acquires;
+DROP TABLE IF EXISTS achievement;
+DROP TABLE IF EXISTS game_genre;
+DROP TABLE IF EXISTS game;
+DROP TABLE IF EXISTS player;
+DROP TABLE IF EXISTS platform;
+DROP TABLE IF EXISTS media;
+DROP TABLE IF EXISTS developer;
+DROP TABLE IF EXISTS company;
+
+PRAGMA foreign_keys = ON;
 
 CREATE TABLE player (
     player_id   INTEGER PRIMARY KEY,
@@ -140,9 +160,9 @@ CREATE TABLE acquires (
 
 CREATE VIEW game_info AS
 SELECT g.game_id, g.title, g.release_year, g.age_rating, c.name AS publisher, g.publisher_id,
-       (SELECT string_agg(genre, ', ' ORDER BY genre) FROM game_genre gg
+       (SELECT group_concat(genre, ', ' ORDER BY genre) FROM game_genre gg
          WHERE gg.game_id = g.game_id) AS genres,
-       (SELECT string_agg(platform_name, ', ' ORDER BY platform_name) FROM available_on a
+       (SELECT group_concat(platform_name, ', ' ORDER BY platform_name) FROM available_on a
          WHERE a.game_id = g.game_id) AS platforms,
        (SELECT MIN(price) FROM available_on a WHERE a.game_id = g.game_id) AS price,
        (SELECT AVG(my_rating) FROM owns o WHERE o.game_id = g.game_id) AS avg_rating,
@@ -150,15 +170,9 @@ SELECT g.game_id, g.title, g.release_year, g.age_rating, c.name AS publisher, g.
 FROM game g
 JOIN company c ON c.company_id = g.publisher_id;
 
-CREATE OR REPLACE FUNCTION check_unlock_owned() RETURNS TRIGGER AS $$
-BEGIN
-    IF NOT EXISTS (SELECT 1 FROM owns WHERE player_id = NEW.player_id AND game_id = NEW.game_id) THEN
-        RAISE EXCEPTION 'player % does not own game %', NEW.player_id, NEW.game_id;
-    END IF;
-    RETURN NEW;
-END;
-$$ LANGUAGE plpgsql;
-
 CREATE TRIGGER unlocks_owned
     BEFORE INSERT ON unlocks
-    FOR EACH ROW EXECUTE FUNCTION check_unlock_owned();
+    WHEN NOT EXISTS (SELECT 1 FROM owns WHERE player_id = NEW.player_id AND game_id = NEW.game_id)
+BEGIN
+    SELECT RAISE(ABORT, 'player does not own game');
+END;

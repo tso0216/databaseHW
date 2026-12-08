@@ -16,13 +16,11 @@ python3 build.py
 | 檔案 | 內容 |
 |---|---|
 | `web/schema.sql` | 建表 |
-| `web/load_db.py` | 建立 `gamedb` 資料庫，執行 `schema.sql`，匯入 `data/*.csv` |
+| `web/load_db.py` | 建立 `web/gamedb.sqlite3`，執行 `schema.sql`，匯入 `data/*.csv` |
 | `web/app.py` | 網站 |
 | `web/templates/`、`web/static/` | 頁面、樣式與遊戲封面圖 |
 # mac
 ```bash
-brew install postgresql@17
-brew services start postgresql@17
 python3 -m venv .venv
 .venv/bin/pip install -r requirements.txt
 .venv/bin/python web/load_db.py
@@ -30,16 +28,11 @@ python3 -m venv .venv
 # opne http://127.0.0.1:5050
 ```
 # windows
-1. 到 https://www.postgresql.org/download/windows/ 下載 PostgreSQL 安裝程式並安裝。安裝時設定的 `postgres` 密碼要記下來。
-2. 在專案根目錄開 PowerShell 執行：
 
 ```powershell
 py -m venv .venv
 .venv\Scripts\pip install -r requirements.txt
-$env:PGUSER = "postgres"
-$env:PGPASSWORD = "你安裝時設的密碼"
 .venv\Scripts\python web\load_db.py
 .venv\Scripts\python web\app.py
 # 打開 http://127.0.0.1:5050
 ```
-

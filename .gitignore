@@ -3,3 +3,4 @@ raw/games.json
 __pycache__/
 .venv/
 docs/
+web/gamedb.sqlite3
