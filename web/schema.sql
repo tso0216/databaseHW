@@ -139,7 +139,7 @@ CREATE TABLE acquires (
 );
 
 CREATE VIEW game_info AS
-SELECT g.game_id, g.title, g.release_year, g.age_rating, c.name AS publisher,
+SELECT g.game_id, g.title, g.release_year, g.age_rating, c.name AS publisher, g.publisher_id,
        (SELECT string_agg(genre, ', ' ORDER BY genre) FROM game_genre gg
          WHERE gg.game_id = g.game_id) AS genres,
        (SELECT string_agg(platform_name, ', ' ORDER BY platform_name) FROM available_on a

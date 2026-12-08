@@ -8,8 +8,10 @@
       <tr><td>Genre</td><td>{{ g.genres }}</td></tr>
       <tr><td>Release Year</td><td>{{ g.release_year }}</td></tr>
       <tr><td>Age Rating</td><td>{{ g.age_rating | age }}</td></tr>
-      <tr><td>Publisher</td><td>{{ g.publisher }}</td></tr>
-      <tr><td>Developer</td><td>{{ developers | map(attribute='name') | join(', ') or '-' }}</td></tr>
+      <tr><td>Publisher</td><td><a href="{{ url_for('company', company_id=g.publisher_id) }}">{{ g.publisher }}</a></td></tr>
+      <tr><td>Developer</td><td>
+        {%- for d in developers %}<a href="{{ url_for('company', company_id=d.company_id) }}">{{ d.name }}</a>{{ ', ' if not loop.last }}{% else %}-{% endfor -%}
+      </td></tr>
       <tr><td>Player Rating</td><td>{{ g.avg_rating | stars }} {{ g.avg_rating | rating }} / 10 ({{ g.num_ratings }} ratings)</td></tr>
       <tr><td>Owned by</td><td>{{ counts.owners }} players, on {{ counts.wishlists }} wishlists</td></tr>
     </table>

@@ -9,11 +9,12 @@
 <div class="top">
   {% set endpoint = request.endpoint %}
   {% set me = players | selectattr('player_id', 'equalto', player_id) | first %}
-  <a href="{{ url_for('games') }}" class="{{ 'on' if endpoint in ('games', 'game', 'developer') }}">Games</a>
+  <a href="{{ url_for('games') }}" class="{{ 'on' if endpoint in ('games', 'game', 'developer', 'company') }}">Games</a>
+  <a href="{{ url_for('library') }}" class="{{ 'on' if endpoint == 'library' }}">Library</a>
   <a href="{{ url_for('friends') }}" class="{{ 'on' if endpoint == 'friends' }}">Friends</a>
 
   <details class="user" id="user-menu">
-    <summary class="{{ 'on' if endpoint == 'library' }}" title="{{ me.name }}">
+    <summary title="{{ me.name }}">
       <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
         <circle cx="12" cy="8" r="4.5"/>
         <path d="M3 21c0-4.4 4-7.5 9-7.5s9 3.1 9 7.5z"/>
@@ -21,7 +22,11 @@
     </summary>
     <div class="menu">
       <b>{{ me.name }}</b>
-      <a href="{{ url_for('library') }}">My Library</a>
+      <div class="info">
+        <div>ID: {{ me.player_id }}</div>
+        <div>Email: {{ me.email or '-' }}</div>
+        <div>Joined: {{ me.join_date or '-' }}</div>
+      </div>
       <form method="post" action="{{ url_for('set_player') }}">
         Switch user
         <select name="player_id" onchange="this.form.submit()">

@@ -26,7 +26,15 @@
   <div>No games to show.</div>
   {% endif %}
 
-{% elif friend %}
+{% else %}
+<form class="add-friend" method="post" action="{{ url_for('add_friend') }}">
+  <span>Your player ID: <b>{{ player_id }}</b></span>
+  <span class="hint">Share it so friends can add you.</span>
+  <label>Add a friend by ID <input name="friend_id" class="short" inputmode="numeric" required></label>
+  <button class="small">Add Friend</button>
+</form>
+
+{% if friend %}
 <div class="browse">
   <div class="friend-list">
     {% for p in friend_list %}
@@ -43,7 +51,11 @@
   <div class="results">
     <div class="friend-head">
       <h2>{{ friend.name }}'s Games</h2>
-      <form method="get">
+      <span class="hint">Friends since {{ friend.since or '-' }}</span>
+      <form method="post" action="{{ url_for('remove_friend', friend_id=friend.player_id) }}">
+        <button class="small plain" onclick="return confirm('Remove {{ friend.name | e }} from your friends?')">Remove friend</button>
+      </form>
+      <form method="get" class="push">
         <input type="hidden" name="tab" value="friends">
         <input type="hidden" name="friend" value="{{ friend.player_id }}">
         <label><input type="checkbox" name="hide_owned" {{ 'checked' if hide_owned }} onchange="this.form.submit()"> Hide games I own</label>
@@ -68,6 +80,7 @@
 </div>
 
 {% else %}
-<div>No friends yet.</div>
+<div>No friends yet. Add one by entering their player ID above.</div>
+{% endif %}
 {% endif %}
 {% endblock %}
