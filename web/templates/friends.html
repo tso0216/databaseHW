@@ -1,0 +1,73 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="tabs">
+  <a href="{{ url_for('friends') }}" class="{{ 'on' if tab == 'recommended' }}">Recommended</a>
+  <a href="{{ url_for('friends', tab='friends') }}" class="{{ 'on' if tab == 'friends' }}">My Friends ({{ friend_list | length }})</a>
+</div>
+
+{% if tab == 'recommended' %}
+  {% if popular %}
+  <div>Games your friends own that you don't.</div>
+  <div class="cards">
+    {% for g in popular %}
+    <div>
+      <a href="{{ url_for('game', game_id=g.game_id) }}"><img src="{{ url_for('static', filename='covers/%d.jpg' % g.game_id) }}" alt="">{{ g.title }}</a>
+      <details class="owners">
+        <summary>{{ g.friends_own }} {{ 'friend' if g.friends_own == 1 else 'friends' }}</summary>
+        <div class="names">
+          {% for p in g.owners %}<a href="{{ url_for('friends', tab='friends', friend=p.id) }}">{{ p.name }}</a>{% endfor %}
+        </div>
+      </details>
+      {% if g.friends_own == popular[0].friends_own %}<span class="most">Most owned</span>{% endif %}
+    </div>
+    {% endfor %}
+  </div>
+  {% else %}
+  <div>No games to show.</div>
+  {% endif %}
+
+{% elif friend %}
+<div class="browse">
+  <div class="friend-list">
+    {% for p in friend_list %}
+    <a href="{{ url_with(friend=p.player_id) }}" class="{{ 'on' if p.player_id == friend.player_id }}">
+      <span class="avatar"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><circle cx="12" cy="8" r="4.5"/><path d="M3 21c0-4.4 4-7.5 9-7.5s9 3.1 9 7.5z"/></svg></span>
+      <span>
+        <b>{{ p.name }}</b>
+        <small>{{ p.num_owned_games }} games</small>
+      </span>
+    </a>
+    {% endfor %}
+  </div>
+
+  <div class="results">
+    <div class="friend-head">
+      <h2>{{ friend.name }}'s Games</h2>
+      <form method="get">
+        <input type="hidden" name="tab" value="friends">
+        <input type="hidden" name="friend" value="{{ friend.player_id }}">
+        <label><input type="checkbox" name="hide_owned" {{ 'checked' if hide_owned }} onchange="this.form.submit()"> Hide games I own</label>
+      </form>
+    </div>
+    <table class="list rows">
+      <tr><th>Title</th><th>Genre</th><th>Price</th><th>Hours ▼</th><th>Their Rating</th><th>You Own</th></tr>
+      {% for g in friend_games %}
+      <tr>
+        <td class="title"><a href="{{ url_for('game', game_id=g.game_id) }}"><img src="{{ url_for('static', filename='covers/%d.jpg' % g.game_id) }}" alt="">{{ g.title }}</a></td>
+        <td>{{ g.genres }}</td>
+        <td class="nowrap">{{ g.price | money }}</td>
+        <td>{{ g.play_hours }}</td>
+        <td class="nowrap">{{ g.my_rating | stars }}</td>
+        <td>{{ '✓' if g.owned }}</td>
+      </tr>
+      {% else %}
+      <tr><td colspan="6">No games to show.</td></tr>
+      {% endfor %}
+    </table>
+  </div>
+</div>
+
+{% else %}
+<div>No friends yet.</div>
+{% endif %}
+{% endblock %}

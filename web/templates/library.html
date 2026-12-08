@@ -1,0 +1,67 @@
+{% extends 'base.html' %}
+{% block content %}
+{% macro title_cell(g) %}
+<td class="title"><a href="{{ url_for('game', game_id=g.game_id) }}"><img src="{{ url_for('static', filename='covers/%d.jpg' % g.game_id) }}" alt="">{{ g.title }}</a></td>
+{% endmacro %}
+
+<div class="tabs">
+  <a href="{{ url_for('library') }}" class="{{ 'on' if tab == 'games' }}">My Games ({{ counts['all'] }})</a>
+  <a href="{{ url_for('library', tab='wishlist') }}" class="{{ 'on' if tab == 'wishlist' }}">Wishlist ({{ wishlist | length }})</a>
+</div>
+
+{% if tab == 'games' %}
+<div class="browse">
+  <table class="side rows">
+    <tr><th>Status</th><th>Games</th></tr>
+    {% for key, (label, _) in filters.items() %}
+    <tr class="{{ 'on' if key == show }}">
+      <td><a href="{{ url_for('library', show=key) }}">{{ label }}</a></td>
+      <td>{{ counts[key] }}</td>
+    </tr>
+    {% endfor %}
+  </table>
+
+  <div class="results">
+    <h2 class="list-title">{{ 'All Games' if show == 'all' else filters[show][0] }}</h2>
+    {{ games | length }} games · {{ '%.1f' % hours }} hours · {{ '$%.2f' % spent }} spent
+    <table class="list rows">
+      <tr><th>Title</th><th>Genre</th><th>Purchased ▼</th><th>Paid</th><th>Hours</th><th>Status</th><th>My Rating</th></tr>
+      {% for g in games %}
+      <tr>
+        {{ title_cell(g) }}
+        <td>{{ g.genres }}</td>
+        <td class="nowrap">{{ g.purchase_date }}</td>
+        <td class="nowrap">{{ g.price_paid | money }}</td>
+        <td>{{ g.play_hours }}</td>
+        <td class="nowrap">{{ g.status.replace('_', ' ') | capitalize }}</td>
+        <td class="nowrap">{{ g.my_rating | stars }}</td>
+      </tr>
+      {% else %}
+      <tr><td colspan="7">No games.</td></tr>
+      {% endfor %}
+    </table>
+  </div>
+</div>
+
+{% else %}
+<table class="list rows">
+  <tr><th>Title</th><th>Genre</th><th>Price</th><th>Added ▼</th><th></th></tr>
+  {% for g in wishlist %}
+  <tr>
+    {{ title_cell(g) }}
+    <td>{{ g.genres }}</td>
+    <td class="nowrap">{{ g.price | money }}</td>
+    <td class="nowrap">{{ g.added_date }}</td>
+    <td class="nowrap">
+      <form method="post" action="{{ url_for('remove_wishlist', game_id=g.game_id) }}">
+        <input type="hidden" name="next" value="{{ url_for('library', tab='wishlist') }}">
+        <button class="small plain">Remove</button>
+      </form>
+    </td>
+  </tr>
+  {% else %}
+  <tr><td colspan="5">Your wishlist is empty. Add games from their game page.</td></tr>
+  {% endfor %}
+</table>
+{% endif %}
+{% endblock %}

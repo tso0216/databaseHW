@@ -1,0 +1,163 @@
+{% extends 'base.html' %}
+{% block content %}
+{% macro sort_header(key, label, first_dir='asc') %}
+  {% if sort == key %}
+    <a href="{{ url_with(sort=key, dir='asc' if direction == 'desc' else 'desc', page=1) }}">{{ label }} {{ '▲' if direction == 'asc' else '▼' }}</a>
+  {% else %}
+    <a href="{{ url_with(sort=key, dir=first_dir, page=1) }}">{{ label }}</a>
+  {% endif %}
+{% endmacro %}
+
+<div class="browse">
+<form class="filters" id="filters" method="get">
+  <input type="hidden" name="sort" value="{{ sort }}">
+  <input type="hidden" name="dir" value="{{ direction }}">
+  <input type="hidden" name="per_page" value="{{ per_page }}">
+
+  <div class="group">
+    <label class="name" for="genre">Genre</label>
+    <select name="genre" id="genre">
+      <option value="">All</option>
+      {% for g in genres %}<option {{ 'selected' if g.genre == f.genre }}>{{ g.genre }}</option>{% endfor %}
+    </select>
+  </div>
+  <div class="group">
+    <label class="name" for="platform">Platform</label>
+    <select name="platform" id="platform">
+      <option value="">All</option>
+      {% for p in all_platforms %}<option value="{{ p.name }}" {{ 'selected' if p.name == f.platform }}>{{ p.name | platforms }}</option>{% endfor %}
+    </select>
+  </div>
+  <div class="group">
+    <label class="name" for="ram">My RAM</label>
+    <div><input name="ram" id="ram" value="{{ f.ram }}" class="short"> GB</div>
+  </div>
+  <div class="group">
+    <label class="name" for="publisher">Publisher</label>
+    <input name="publisher" id="publisher" value="{{ f.publisher }}" list="publishers">
+    <datalist id="publishers">{% for p in publishers %}<option value="{{ p.name }}">{% endfor %}</datalist>
+    <label class="check"><input type="checkbox" name="subs" {{ 'checked' if f.subs }}> Include subsidiaries</label>
+  </div>
+  <div class="group">
+    <span class="name">Year <span id="year-text" class="value"></span></span>
+    <span class="slider">
+      <span class="track"></span>
+      <input type="range" name="year_from" min="{{ ranges.min_year }}" max="{{ ranges.max_year }}"
+             value="{{ f.year_from or ranges.min_year }}" data-default="{{ ranges.min_year }}">
+      <input type="range" name="year_to" min="{{ ranges.min_year }}" max="{{ ranges.max_year }}"
+             value="{{ f.year_to or ranges.max_year }}" data-default="{{ ranges.max_year }}">
+    </span>
+  </div>
+  <div class="group">
+    <span class="name">Max price <span id="price-text" class="value"></span></span>
+    <span class="slider">
+      <span class="track"></span>
+      <input type="range" name="max_price" min="0" max="{{ ranges.max_price }}"
+             value="{{ f.max_price or ranges.max_price }}" data-default="{{ ranges.max_price }}">
+    </span>
+  </div>
+  <div class="group">
+    <label class="name" for="stars">Rating</label>
+    <select name="stars" id="stars">
+      <option value="">Any</option>
+      {% for n in [4, 3, 2, 1] %}
+      <option value="{{ n }}" {{ 'selected' if f.stars == n | string }}>{{ '★' * n }}{{ '☆' * (5 - n) }} &amp; up</option>
+      {% endfor %}
+    </select>
+  </div>
+  <div class="group">
+    <label class="name" for="min_ratings">Rated by at least</label>
+    <div><input name="min_ratings" id="min_ratings" value="{{ f.min_ratings }}" class="short"> players</div>
+  </div>
+  <div class="group">
+    <label class="check"><input type="checkbox" name="hide_owned" {{ 'checked' if f.hide_owned }}> Hide games I own</label>
+  </div>
+
+  <div class="actions">
+    <a href="{{ url_for('games') }}">Clear</a>
+    <button>Search</button>
+  </div>
+</form>
+
+<div class="results">
+  <div class="topbar">
+    <input class="search" name="title" form="filters" value="{{ f.title }}" placeholder="Search">
+  </div>
+  <table class="list rows">
+    <tr>
+      <th>{{ sort_header('title', 'Title') }}</th>
+      <th>Genre</th>
+      <th>{{ sort_header('year', 'Year', 'desc') }}</th>
+      <th>{{ sort_header('publisher', 'Publisher') }}</th>
+      <th>Platforms</th>
+      <th>{{ sort_header('rating', 'Rating', 'desc') }}</th>
+      <th>{{ sort_header('price', 'Price') }}</th>
+    </tr>
+    {% for g in games %}
+    <tr>
+      <td class="title"><a href="{{ url_for('game', game_id=g.game_id) }}"><img src="{{ url_for('static', filename='covers/%d.jpg' % g.game_id) }}" alt="">{{ g.title }}</a></td>
+      <td>{{ g.genres }}</td>
+      <td>{{ g.release_year }}</td>
+      <td>{{ g.publisher }}</td>
+      {% set on = (g.platforms or '').split(', ') %}
+      <td class="nowrap">
+        {%- for key, label in [('windows', 'Windows'), ('mac', 'macOS'), ('linux', 'Linux')] if key in on %}
+        <img class="os" src="{{ url_for('static', filename='icons/%s.svg' % ('apple' if key == 'mac' else key)) }}" alt="{{ label }}" title="{{ label }}">
+        {%- endfor %}
+      </td>
+      <td class="nowrap">{{ g.avg_rating | stars }}{% if g.num_ratings %} ({{ g.num_ratings }}){% endif %}</td>
+      <td class="nowrap">{{ g.price | money }}</td>
+    </tr>
+    {% else %}
+    <tr><td colspan="7">No games found.</td></tr>
+    {% endfor %}
+  </table>
+
+  <div class="pager">
+  <span></span>
+  <span>
+    {% if page > 1 %}<a href="{{ url_with(page=page - 1) }}">&laquo; Previous</a>{% endif %}
+    Page {{ page }} of {{ pages }}
+    {% if page < pages %}<a href="{{ url_with(page=page + 1) }}">Next &raquo;</a>{% endif %}
+  </span>
+  <span>Show
+    {% for n in page_sizes %}
+      {% if n == per_page %}<b>{{ n }}</b>{% else %}<a href="{{ url_with(per_page=n, page=1) }}">{{ n }}</a>{% endif %}
+    {% endfor %}
+  </span>
+</div>
+</div>
+</div>
+
+<script>
+  var form = document.querySelector('.filters');
+  var yearFrom = form.year_from, yearTo = form.year_to, maxPrice = form.max_price;
+
+  function fill(input, from, to) {
+    var min = +input.min, max = +input.max;
+    var track = input.parentNode.querySelector('.track');
+    var left = (from - min) / (max - min) * 100, right = (to - min) / (max - min) * 100;
+    track.style.background = 'linear-gradient(to right, #ccc ' + left + '%, #2f6d3a ' + left + '%, #2f6d3a '
+                             + right + '%, #ccc ' + right + '%)';
+  }
+
+  function update(e) {
+    if (+yearFrom.value > +yearTo.value) {
+      if (e && e.target === yearFrom) yearFrom.value = yearTo.value; else yearTo.value = yearFrom.value;
+    }
+    yearFrom.style.zIndex = yearFrom.value == yearFrom.max ? 2 : 1;
+    fill(yearFrom, yearFrom.value, yearTo.value);
+    fill(maxPrice, maxPrice.min, maxPrice.value);
+    document.getElementById('year-text').textContent = yearFrom.value + ' – ' + yearTo.value;
+    document.getElementById('price-text').textContent = maxPrice.value == 0 ? 'Free' : '$' + maxPrice.value;
+  }
+  [yearFrom, yearTo, maxPrice].forEach(function (r) { r.addEventListener('input', update); });
+  update();
+
+  form.addEventListener('submit', function () {
+    [yearFrom, yearTo, maxPrice].forEach(function (r) {
+      if (r.value == r.dataset.default) r.disabled = true;
+    });
+  });
+</script>
+{% endblock %}

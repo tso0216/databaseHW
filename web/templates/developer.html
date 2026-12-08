@@ -1,0 +1,33 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>{{ dev.name }}</h2>
+
+<h3>Employment History</h3>
+<table>
+  <tr><th>Company</th><th>From</th><th>To</th></tr>
+  {% for j in jobs %}
+  <tr>
+    <td>{{ j.name }}</td>
+    <td class="nowrap">{{ j.start_date }}</td>
+    <td class="nowrap">{{ j.end_date or 'Present' }}</td>
+  </tr>
+  {% else %}
+  <tr><td colspan="3">No employment recorded.</td></tr>
+  {% endfor %}
+</table>
+
+<h3>Games ({{ credits | length }})</h3>
+<table class="list rows">
+  <tr><th>Title</th><th>Role</th><th>Year</th><th>Publisher</th></tr>
+  {% for g in credits %}
+  <tr>
+    <td class="title"><a href="{{ url_for('game', game_id=g.game_id) }}"><img src="{{ url_for('static', filename='covers/%d.jpg' % g.game_id) }}" alt="">{{ g.title }}</a></td>
+    <td>{{ g.role | capitalize if g.role else '-' }}</td>
+    <td>{{ g.release_year or '-' }}</td>
+    <td>{{ g.publisher }}</td>
+  </tr>
+  {% else %}
+  <tr><td colspan="4">No games recorded.</td></tr>
+  {% endfor %}
+</table>
+{% endblock %}

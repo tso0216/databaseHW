@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Game Database</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="top">
+  {% set endpoint = request.endpoint %}
+  {% set me = players | selectattr('player_id', 'equalto', player_id) | first %}
+  <a href="{{ url_for('games') }}" class="{{ 'on' if endpoint in ('games', 'game', 'developer') }}">Games</a>
+  <a href="{{ url_for('friends') }}" class="{{ 'on' if endpoint == 'friends' }}">Friends</a>
+
+  <details class="user" id="user-menu">
+    <summary class="{{ 'on' if endpoint == 'library' }}" title="{{ me.name }}">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+        <circle cx="12" cy="8" r="4.5"/>
+        <path d="M3 21c0-4.4 4-7.5 9-7.5s9 3.1 9 7.5z"/>
+      </svg>
+    </summary>
+    <div class="menu">
+      <b>{{ me.name }}</b>
+      <a href="{{ url_for('library') }}">My Library</a>
+      <form method="post" action="{{ url_for('set_player') }}">
+        Switch user
+        <select name="player_id" onchange="this.form.submit()">
+          {% for p in players %}
+          <option value="{{ p.player_id }}" {{ 'selected' if p.player_id == player_id }}>{{ p.name }}</option>
+          {% endfor %}
+        </select>
+      </form>
+    </div>
+  </details>
+</div>
+<div class="box">
+{% block content %}{% endblock %}
+</div>
+<script>
+  document.addEventListener('click', function (e) {
+    document.querySelectorAll('#user-menu[open], .owners[open]').forEach(function (d) {
+      if (!d.contains(e.target)) d.removeAttribute('open');
+    });
+    if (e.target.closest('a, details, input, button, label, form') || String(getSelection())) return;
+    var row = e.target.closest('.rows tr, .cards > div');
+    var link = row && row.querySelector('a');
+    if (!link) return;
+    if (e.metaKey || e.ctrlKey) window.open(link.href); else location.href = link.href;
+  });
+</script>
+</body>
+</html>

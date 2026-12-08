@@ -1,0 +1,104 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="hero">
+  <img class="cover" src="{{ url_for('static', filename='covers/%d.jpg' % g.game_id) }}" alt="">
+  <div class="info">
+    <h2>{{ g.title }}</h2>
+    <table class="kv">
+      <tr><td>Genre</td><td>{{ g.genres }}</td></tr>
+      <tr><td>Release Year</td><td>{{ g.release_year }}</td></tr>
+      <tr><td>Age Rating</td><td>{{ g.age_rating | age }}</td></tr>
+      <tr><td>Publisher</td><td>{{ g.publisher }}</td></tr>
+      <tr><td>Developer</td><td>{{ developers | map(attribute='name') | join(', ') or '-' }}</td></tr>
+      <tr><td>Player Rating</td><td>{{ g.avg_rating | stars }} {{ g.avg_rating | rating }} / 10 ({{ g.num_ratings }} ratings)</td></tr>
+      <tr><td>Owned by</td><td>{{ counts.owners }} players, on {{ counts.wishlists }} wishlists</td></tr>
+    </table>
+
+    {% if owned %}
+    <form class="mine" method="post" action="{{ url_for('remove_owned', game_id=g.game_id) }}">
+      <div class="buttons">
+        <button class="plain" onclick="return confirm('Remove {{ g.title | e }} from your library?')">Remove from library</button>
+      </div>
+    </form>
+    {% else %}
+    <form class="mine" method="post" action="{{ url_for('add_owned', game_id=g.game_id) }}">
+      <div class="buttons">
+        <button>Add to library</button>
+        {% if wished %}
+        <button class="plain" formaction="{{ url_for('remove_wishlist', game_id=g.game_id) }}" formnovalidate>♥ On your wishlist · Remove</button>
+        {% else %}
+        <button class="plain" formaction="{{ url_for('add_wishlist', game_id=g.game_id) }}" formnovalidate>♡ Add to wishlist</button>
+        {% endif %}
+      </div>
+    </form>
+    {% endif %}
+  </div>
+</div>
+
+<h3>Platforms &amp; Requirements</h3>
+<table>
+  <tr><th>Platform</th><th>Price</th><th>Min RAM</th><th>Min GPU</th><th>Disk Space</th></tr>
+  {% for p in platform_rows %}
+  <tr>
+    <td>{{ p.platform_name | platforms }}</td>
+    <td>{{ p.price | money }}</td>
+    <td>{{ '%g GB' % p.min_ram if p.min_ram is not none else '-' }}</td>
+    <td>{{ p.min_gpu or '-' }}</td>
+    <td>{{ '%g GB' % p.disk_space if p.disk_space is not none else '-' }}</td>
+  </tr>
+  {% endfor %}
+</table>
+
+<h3>Media Reviews</h3>
+<table>
+  <tr><th>Media</th><th>Type</th><th>Score</th><th>Date</th></tr>
+  {% for r in reviews %}
+  <tr>
+    <td>{% if r.url %}<a href="{{ r.url }}">{{ r.media_name }}</a>{% else %}{{ r.media_name }}{% endif %}</td>
+    <td>{{ r.media_type }}</td>
+    <td>{{ '%g' % r.score }}</td>
+    <td>{{ r.review_date or '-' }}</td>
+  </tr>
+  {% else %}
+  <tr><td colspan="4">No reviews.</td></tr>
+  {% endfor %}
+</table>
+
+<h3>Development Team</h3>
+<table class="rows">
+  <tr><th>Developer</th><th>Role</th></tr>
+  {% for d in team %}
+  <tr>
+    <td><a href="{{ url_for('developer', dev_id=d.dev_id) }}">{{ d.name }}</a></td>
+    <td>{{ d.role | capitalize if d.role else '-' }}</td>
+  </tr>
+  {% else %}
+  <tr><td colspan="2">No developers recorded.</td></tr>
+  {% endfor %}
+</table>
+
+{% set done = achievements | selectattr('unlocked') | list | length %}
+<div class="ach-head">
+  <h3>Achievements ({{ achievements | length }})</h3>
+  {% if owned and achievements %}
+  <span class="progress"><span style="width: {{ 100 * done / (achievements | length) }}%"></span></span>
+  {{ done }} of {{ achievements | length }} unlocked
+  {% endif %}
+</div>
+<table class="ach">
+  <tr><th>Name</th><th>Description</th>{% if owned %}<th>Unlocked</th>{% endif %}</tr>
+  {% for a in achievements %}
+  <tr class="{{ 'locked' if owned and not a.unlocked }}">
+    <td><b>{{ a.ach_name }}</b></td>
+    <td>{{ a.description or '-' }}</td>
+    {% if owned %}<td class="date">{% if a.unlocked %}<span>✓</span> {{ a.unlock_date or '' }}{% else %}
+      <form method="post" action="{{ url_for('unlock', game_id=g.game_id) }}">
+        <input type="hidden" name="ach_name" value="{{ a.ach_name }}">
+        <button class="small">Mark unlocked</button>
+      </form>{% endif %}</td>{% endif %}
+  </tr>
+  {% else %}
+  <tr><td colspan="{{ 3 if owned else 2 }}">No achievements.</td></tr>
+  {% endfor %}
+</table>
+{% endblock %}

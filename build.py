@@ -73,13 +73,19 @@ def is_wikidata_id(label):
     return label.startswith('Q') and label[1:].isdigit()
 
 
+def start_date(row):
+    # Wikidata 的日期未知時，start 會是一個網址，當成沒有日期
+    start = row.get('start', '')
+    return start[:10] if re.match(r'\d{4}-\d{2}-\d{2}', start) else None
+
+
 # 一家公司有多個母公司時，取開始日期最新的那一個
 parent_rows = sorted(load('wd_parent.json'), key=lambda r: r.get('start', ''))
 parent_of = {}  # 子公司名稱 -> (母公司名稱, 日期)
 for row in parent_rows:
     if is_wikidata_id(row['sLabel']) or is_wikidata_id(row['pLabel']):
         continue
-    acquire_date = row['start'][:10] if 'start' in row else None
+    acquire_date = start_date(row)
     parent_of[row['sLabel']] = (row['pLabel'], acquire_date)
 
 acquires = []
