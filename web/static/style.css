@@ -44,6 +44,7 @@ body {
   z-index: 10;
 }
 .user .menu b { display: block; margin-bottom: 8px; }
+.user .menu .info { color: #555; font-size: 0.9em; margin-bottom: 8px; }
 .user .menu a { color: #1f6fb2; display: block; padding: 6px 0; border-top: 1px solid #eee; border-bottom: 1px solid #eee; margin-bottom: 8px; }
 .user .menu select { display: block; width: 100%; margin-top: 4px; }
 
@@ -146,6 +147,10 @@ th { background: #f0f0f0; white-space: nowrap; }
 .friend-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
 .friend-head h2 { margin: 0; }
 .list-title { margin-bottom: 4px; }
+.list-head { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding-bottom: 8px; border-bottom: 1px solid #ddd; }
+.list-head h2 { margin: 0; }
+.list-head .stats { color: #555; white-space: nowrap; }
+.list-head .stats span + span { margin-left: 12px; padding-left: 12px; border-left: 1px solid #ccc; }
 
 .rows td a, .cards a { color: #333; text-decoration: none; }
 .rows tr:has(a), .cards > div { cursor: pointer; }
@@ -181,3 +186,17 @@ button.small { padding: 3px 10px; font-size: 12px; }
 .ach form { margin: 0; }
 .hint { color: #888; }
 .mine .buttons:first-child { margin-top: 0; }
+
+/* company links inside clickable rows: keep them looking like links */
+.rows td a.co { color: #1f6fb2; }
+.rows td a.co:hover { text-decoration: underline; }
+.chain { margin: 0 0 10px; color: #555; }
+.chain .arrow { margin: 0 6px; color: #999; }
+
+.add-friend { display: flex; align-items: center; gap: 14px; margin-bottom: 16px; padding: 10px 14px;
+              border: 1px solid #ccc; border-radius: 6px; background: #f8fbf7; }
+.add-friend label { margin-left: auto; }
+.add-friend input { width: 80px; }
+.friend-head { gap: 12px; justify-content: flex-start; }
+.friend-head form { margin: 0; }
+.friend-head .push { margin-left: auto; }

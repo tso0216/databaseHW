@@ -33,6 +33,10 @@
     <div><input name="ram" id="ram" value="{{ f.ram }}" class="short"> GB</div>
   </div>
   <div class="group">
+    <label class="name" for="disk">My Disk</label>
+    <div><input name="disk" id="disk" value="{{ f.disk }}" class="short"> GB</div>
+  </div>
+  <div class="group">
     <label class="name" for="publisher">Publisher</label>
     <input name="publisher" id="publisher" value="{{ f.publisher }}" list="publishers">
     <datalist id="publishers">{% for p in publishers %}<option value="{{ p.name }}">{% endfor %}</datalist>
@@ -98,7 +102,7 @@
       <td class="title"><a href="{{ url_for('game', game_id=g.game_id) }}"><img src="{{ url_for('static', filename='covers/%d.jpg' % g.game_id) }}" alt="">{{ g.title }}</a></td>
       <td>{{ g.genres }}</td>
       <td>{{ g.release_year }}</td>
-      <td>{{ g.publisher }}</td>
+      <td><a class="co" href="{{ url_for('company', company_id=g.publisher_id) }}">{{ g.publisher }}</a></td>
       {% set on = (g.platforms or '').split(', ') %}
       <td class="nowrap">
         {%- for key, label in [('windows', 'Windows'), ('mac', 'macOS'), ('linux', 'Linux')] if key in on %}

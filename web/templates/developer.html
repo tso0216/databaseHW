@@ -7,7 +7,7 @@
   <tr><th>Company</th><th>From</th><th>To</th></tr>
   {% for j in jobs %}
   <tr>
-    <td>{{ j.name }}</td>
+    <td><a href="{{ url_for('company', company_id=j.company_id) }}">{{ j.name }}</a></td>
     <td class="nowrap">{{ j.start_date }}</td>
     <td class="nowrap">{{ j.end_date or 'Present' }}</td>
   </tr>
@@ -24,7 +24,7 @@
     <td class="title"><a href="{{ url_for('game', game_id=g.game_id) }}"><img src="{{ url_for('static', filename='covers/%d.jpg' % g.game_id) }}" alt="">{{ g.title }}</a></td>
     <td>{{ g.role | capitalize if g.role else '-' }}</td>
     <td>{{ g.release_year or '-' }}</td>
-    <td>{{ g.publisher }}</td>
+    <td><a class="co" href="{{ url_for('company', company_id=g.publisher_id) }}">{{ g.publisher }}</a></td>
   </tr>
   {% else %}
   <tr><td colspan="4">No games recorded.</td></tr>

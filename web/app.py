@@ -63,7 +63,7 @@ def current_player():
 
 @app.context_processor
 def inject_players():
-    players = query('SELECT player_id, name FROM player ORDER BY name')
+    players = query('SELECT player_id, name, email, join_date FROM player ORDER BY name')
     return {'players': players, 'player_id': current_player()}
 
 
@@ -111,10 +111,10 @@ PAGE_SIZES = [10, 25, 50, 100]
 def games():
     a = request.args
     f = {key: a.get(key, '').strip() for key in
-         ('title', 'genre', 'year_from', 'year_to', 'publisher', 'platform', 'ram', 'stars', 'min_ratings', 'max_price')}
+         ('title', 'genre', 'year_from', 'year_to', 'publisher', 'platform', 'ram', 'disk', 'stars', 'min_ratings', 'max_price')}
     f['subs'] = a.get('subs') == 'on'
     f['hide_owned'] = a.get('hide_owned') == 'on'
-    nums = {key: to_number(f[key]) for key in ('year_from', 'year_to', 'ram', 'min_ratings', 'max_price')}
+    nums = {key: to_number(f[key]) for key in ('year_from', 'year_to', 'ram', 'disk', 'min_ratings', 'max_price')}
 
     where = ['TRUE']
     params = {'player_id': current_player(), **f, **nums}
@@ -140,12 +140,14 @@ def games():
     elif f['publisher']:
         where.append('LOWER(i.publisher) = LOWER(%(publisher)s)')
 
-    if f['platform'] or nums['ram'] is not None:
+    if f['platform'] or nums['ram'] is not None or nums['disk'] is not None:
         cond = ['a.game_id = i.game_id']
         if f['platform']:
             cond.append('a.platform_name = %(platform)s')
         if nums['ram'] is not None:
             cond.append('a.min_ram <= %(ram)s')
+        if nums['disk'] is not None:
+            cond.append('a.disk_space <= %(disk)s')
         where.append(f"EXISTS (SELECT 1 FROM available_on a WHERE {' AND '.join(cond)})")
 
     if f['stars'] in ('1', '2', '3', '4'):
@@ -190,7 +192,7 @@ def game(game_id):
         return render_template('message.html', message='Game not found.'), 404
     params = {'id': game_id, 'player_id': current_player()}
     developers = query('''
-        SELECT c.name FROM develops d JOIN company c ON c.company_id = d.company_id
+        SELECT c.company_id, c.name FROM develops d JOIN company c ON c.company_id = d.company_id
         WHERE d.game_id = %(id)s ORDER BY c.name''', params)
     counts = query_one('''
         SELECT (SELECT COUNT(*) FROM owns WHERE game_id = %(id)s) AS owners,
@@ -297,7 +299,7 @@ def developer(dev_id):
     if dev is None:
         return render_template('message.html', message='Developer not found.'), 404
     jobs = query('''
-        SELECT c.name, e.start_date, e.end_date FROM employment e
+        SELECT c.company_id, c.name, e.start_date, e.end_date FROM employment e
         JOIN company c ON c.company_id = e.company_id
         WHERE e.dev_id = %s ORDER BY e.end_date DESC NULLS FIRST, e.start_date DESC''', [dev_id])
     credits = query('''
@@ -305,6 +307,49 @@ def developer(dev_id):
         FROM works_on w JOIN game_info i ON i.game_id = w.game_id
         WHERE w.dev_id = %s ORDER BY i.release_year DESC NULLS LAST, i.title''', [dev_id])
     return render_template('developer.html', dev=dev, jobs=jobs, credits=credits)
+
+
+@app.get('/company/<int:company_id>')
+def company(company_id):
+    co = query_one('SELECT * FROM company WHERE company_id = %s', [company_id])
+    if co is None:
+        return render_template('message.html', message='Company not found.'), 404
+    params = {'id': company_id}
+    # Walk acquires upward: this company, its parent, the parent's parent, ...
+    # Each company has at most one parent (subsidiary_id is the PK), so this is a single path.
+    # depth < 20 stops the recursion if the data ever contains a cycle (A -> B -> A).
+    chain = query('''
+        WITH RECURSIVE chain(company_id, depth) AS (
+            SELECT company_id, 0 FROM company WHERE company_id = %(id)s
+            UNION ALL
+            SELECT a.parent_id, ch.depth + 1
+            FROM acquires a JOIN chain ch ON a.subsidiary_id = ch.company_id
+            WHERE ch.depth < 20
+        )
+        SELECT c.company_id, c.name FROM chain ch JOIN company c ON c.company_id = ch.company_id
+        ORDER BY ch.depth''', params)
+    parent = query_one('''
+        SELECT c.company_id, c.name, a.acquire_date
+        FROM acquires a JOIN company c ON c.company_id = a.parent_id
+        WHERE a.subsidiary_id = %(id)s''', params)
+    subsidiaries = query('''
+        SELECT c.company_id, c.name, a.acquire_date
+        FROM acquires a JOIN company c ON c.company_id = a.subsidiary_id
+        WHERE a.parent_id = %(id)s ORDER BY a.acquire_date NULLS LAST, c.name''', params)
+    published = query('''
+        SELECT game_id, title, release_year, genres FROM game_info
+        WHERE publisher_id = %(id)s ORDER BY release_year DESC NULLS LAST, title''', params)
+    developed = query('''
+        SELECT i.game_id, i.title, i.release_year, i.genres, i.publisher, i.publisher_id
+        FROM develops d JOIN game_info i ON i.game_id = d.game_id
+        WHERE d.company_id = %(id)s ORDER BY i.release_year DESC NULLS LAST, i.title''', params)
+    employees = query('''
+        SELECT dv.dev_id, dv.name, e.start_date, e.end_date
+        FROM employment e JOIN developer dv ON dv.dev_id = e.dev_id
+        WHERE e.company_id = %(id)s
+        ORDER BY e.end_date IS NULL DESC, e.start_date DESC, dv.name''', params)
+    return render_template('company.html', co=co, chain=chain, parent=parent, subsidiaries=subsidiaries,
+                           published=published, developed=developed, employees=employees)
 
 
 STATUS_FILTERS = {
@@ -347,7 +392,7 @@ def friends():
     tab = 'friends' if request.args.get('tab') == 'friends' else 'recommended'
     hide_owned = request.args.get('hide_owned') == 'on'
     friend_list = query('''
-        SELECT p.player_id, p.name,
+        SELECT p.player_id, p.name, f.since,
                (SELECT COUNT(*) FROM owns o WHERE o.player_id = p.player_id) AS num_owned_games
         FROM friend f JOIN player p ON p.player_id = f.friend_id
         WHERE f.user_id = %s ORDER BY p.name''', [player_id])
@@ -383,6 +428,38 @@ def friends():
     return render_template('friends.html', tab=tab, friend_list=friend_list, popular=popular,
                            friend=friend, friend_games=friend_games,
                            hide_owned=hide_owned)
+
+
+@app.post('/friends/add')
+def add_friend():
+    """Add a friend by player ID. Both directions are written in one transaction (schema 2.1)."""
+    me = current_player()
+    try:
+        other = int(request.form.get('friend_id', '').strip())
+    except ValueError:
+        raise BadInput('Please enter a player ID (a number).')
+    key = {'a': me, 'b': other}
+    if query_one('SELECT 1 FROM friend WHERE user_id = %(a)s AND friend_id = %(b)s', key):
+        raise BadInput('You are already friends with this player.')
+    try:
+        execute(('INSERT INTO friend (user_id, friend_id, since) VALUES (%(a)s, %(b)s, CURRENT_DATE)', key),
+                ('INSERT INTO friend (user_id, friend_id, since) VALUES (%(b)s, %(a)s, CURRENT_DATE)', key))
+    except psycopg.errors.CheckViolation:
+        raise BadInput("You can't add yourself as a friend.")
+    except psycopg.errors.ForeignKeyViolation:
+        raise BadInput(f'No player with ID {other}.')
+    except psycopg.errors.UniqueViolation:
+        raise BadInput('You are already friends with this player.')
+    return redirect(url_for('friends', tab='friends', friend=other))
+
+
+@app.post('/friends/<int:friend_id>/delete')
+def remove_friend(friend_id):
+    """Remove a friendship: both rows are deleted in one transaction."""
+    key = {'a': current_player(), 'b': friend_id}
+    execute(('''DELETE FROM friend WHERE (user_id = %(a)s AND friend_id = %(b)s)
+                                  OR (user_id = %(b)s AND friend_id = %(a)s)''', key))
+    return redirect(url_for('friends', tab='friends'))
 
 
 if __name__ == '__main__':

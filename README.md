@@ -29,13 +29,17 @@ python3 -m venv .venv
 .venv/bin/python web/app.py      
 # opne http://127.0.0.1:5050
 ```
-# window
-```bash
+# windows
+1. 到 https://www.postgresql.org/download/windows/ 下載 PostgreSQL 安裝程式並安裝。安裝時設定的 `postgres` 密碼要記下來。
+2. 在專案根目錄開 PowerShell 執行：
+
+```powershell
 py -m venv .venv
 .venv\Scripts\pip install -r requirements.txt
 $env:PGUSER = "postgres"
-$env:PGPASSWORD = "你剛剛社的密碼"
+$env:PGPASSWORD = "你安裝時設的密碼"
 .venv\Scripts\python web\load_db.py
 .venv\Scripts\python web\app.py
-#opne http://127.0.0.1:5050
+# 打開 http://127.0.0.1:5050
 ```
+

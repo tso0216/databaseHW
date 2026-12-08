@@ -1,0 +1,78 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>{{ co.name }}</h2>
+
+{% if chain | length > 1 %}
+<p class="chain">
+  {%- for c in chain %}
+  {% if loop.first %}<b>{{ c.name }}</b>{% else %}<a href="{{ url_for('company', company_id=c.company_id) }}">{{ c.name }}</a>{% endif %}
+  {%- if not loop.last %} <span class="arrow" title="acquired by">←</span>{% endif %}
+  {%- endfor %}
+</p>
+{% endif %}
+
+<table class="kv">
+  <tr><td>Founded</td><td>{{ co.founded_year or '-' }}</td></tr>
+  <tr><td>Owner</td><td>{{ co.owner or '-' }}</td></tr>
+  <tr><td>Status</td><td>{% if co.is_active is none %}-{% elif co.is_active %}Active{% else %}Inactive{% endif %}</td></tr>
+  <tr><td>Parent Company</td><td>
+    {%- if parent %}<a href="{{ url_for('company', company_id=parent.company_id) }}">{{ parent.name }}</a>{% if parent.acquire_date %} (acquired {{ parent.acquire_date }}){% endif %}{% else %}-{% endif -%}
+  </td></tr>
+</table>
+
+<h3>Subsidiaries ({{ subsidiaries | length }})</h3>
+<table class="rows">
+  <tr><th>Company</th><th>Acquired</th></tr>
+  {% for s in subsidiaries %}
+  <tr>
+    <td><a href="{{ url_for('company', company_id=s.company_id) }}">{{ s.name }}</a></td>
+    <td class="nowrap">{{ s.acquire_date or '-' }}</td>
+  </tr>
+  {% else %}
+  <tr><td colspan="2">No subsidiaries.</td></tr>
+  {% endfor %}
+</table>
+
+<h3>Published Games ({{ published | length }})</h3>
+<table class="list rows">
+  <tr><th>Title</th><th>Genre</th><th>Year</th></tr>
+  {% for g in published %}
+  <tr>
+    <td class="title"><a href="{{ url_for('game', game_id=g.game_id) }}"><img src="{{ url_for('static', filename='covers/%d.jpg' % g.game_id) }}" alt="">{{ g.title }}</a></td>
+    <td>{{ g.genres or '-' }}</td>
+    <td>{{ g.release_year or '-' }}</td>
+  </tr>
+  {% else %}
+  <tr><td colspan="3">No published games.</td></tr>
+  {% endfor %}
+</table>
+
+<h3>Developed Games ({{ developed | length }})</h3>
+<table class="list rows">
+  <tr><th>Title</th><th>Genre</th><th>Year</th><th>Publisher</th></tr>
+  {% for g in developed %}
+  <tr>
+    <td class="title"><a href="{{ url_for('game', game_id=g.game_id) }}"><img src="{{ url_for('static', filename='covers/%d.jpg' % g.game_id) }}" alt="">{{ g.title }}</a></td>
+    <td>{{ g.genres or '-' }}</td>
+    <td>{{ g.release_year or '-' }}</td>
+    <td>{% if g.publisher_id == co.company_id %}{{ g.publisher }}{% else %}<a class="co" href="{{ url_for('company', company_id=g.publisher_id) }}">{{ g.publisher }}</a>{% endif %}</td>
+  </tr>
+  {% else %}
+  <tr><td colspan="4">No developed games.</td></tr>
+  {% endfor %}
+</table>
+
+<h3>Employees ({{ employees | length }})</h3>
+<table class="rows">
+  <tr><th>Developer</th><th>From</th><th>To</th></tr>
+  {% for e in employees %}
+  <tr>
+    <td><a href="{{ url_for('developer', dev_id=e.dev_id) }}">{{ e.name }}</a></td>
+    <td class="nowrap">{{ e.start_date or '-' }}</td>
+    <td class="nowrap">{{ e.end_date or 'Present' }}</td>
+  </tr>
+  {% else %}
+  <tr><td colspan="3">No employees recorded.</td></tr>
+  {% endfor %}
+</table>
+{% endblock %}
