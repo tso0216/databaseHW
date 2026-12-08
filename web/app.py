@@ -111,7 +111,8 @@ PAGE_SIZES = [10, 25, 50, 100]
 def games():
     a = request.args
     f = {key: a.get(key, '').strip() for key in
-         ('title', 'genre', 'year_from', 'year_to', 'publisher', 'platform', 'ram', 'stars', 'min_ratings', 'max_price')}
+         ('title', 'genre', 'year_from', 'year_to', 'publisher', 'ram', 'stars', 'min_ratings', 'max_price')}
+    f['platforms'] = [p for p in a.getlist('platform') if p]
     f['subs'] = a.get('subs') == 'on'
     f['hide_owned'] = a.get('hide_owned') == 'on'
     nums = {key: to_number(f[key]) for key in ('year_from', 'year_to', 'ram', 'min_ratings', 'max_price')}
@@ -140,10 +141,10 @@ def games():
     elif f['publisher']:
         where.append('LOWER(i.publisher) = LOWER(%(publisher)s)')
 
-    if f['platform'] or nums['ram'] is not None:
+    if f['platforms'] or nums['ram'] is not None:
         cond = ['a.game_id = i.game_id']
-        if f['platform']:
-            cond.append('a.platform_name = %(platform)s')
+        if f['platforms']:
+            cond.append('a.platform_name = ANY(%(platforms)s)')
         if nums['ram'] is not None:
             cond.append('a.min_ram <= %(ram)s')
         where.append(f"EXISTS (SELECT 1 FROM available_on a WHERE {' AND '.join(cond)})")
